@@ -1,23 +1,28 @@
-Welcome to the shop-api-documentation wiki!
+# Welcome to the Zalando-api-documentation wiki!
 
-Appdomains
+blabla einleitung
+
+## Appdomains  
 different article data because of legal reasions
 
-Brands
-brand vs brand family
-e.g. adidas boss
 
-Categories
-type
-outlet
-CC
+## Brands 
+brand vs brand family  
+e.g. adidas boss  
 
 
-Filter
-which filter
-for what kind of articles
+## Categories  
+type  
+outlet  
+CC  
 
-Articles
-model
-confic
-simple
+
+## Filter   
+which filter  
+for what kind of articles  
+
+
+## Articles  
+model  
+confic  
+simple  
