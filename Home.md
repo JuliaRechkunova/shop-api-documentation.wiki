@@ -1,4 +1,4 @@
-# Welcome to the Zalando-api-documentation wiki!
+# Welcome to the Zalando api-documentation!
 
 blabla einleitung
 
@@ -8,8 +8,17 @@ You can choose a country-language combination by app domain ID. For legal reason
 Tabelle einfügen   
 
 ## Brands 
-brand vs brand family  
-e.g. adidas boss  
+We have a huge number of different brands, e.g. adidas, Nike, converse,...   
+
+Each article has one brand and each brand family has at least 2 brands. A brand family can have a different name than all assigned brands or a same name with one assigned brand.   
+
+e.g.:
+    
+brand family: adidas   
+assigned brands: adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR    
+
+brand family: Tiger of Sweden   
+assigned brands: Tiger of Sweden, Tiger of Sweden Jeans  
 
 
 ## Categories  
@@ -19,9 +28,9 @@ We provide a list of categories per app domain with following informations:
 * parent
 * sort_position
 * suggested filter
-* type
+* type (default, sports, premium)
 * outlet
-* target group 
+* target group (women, men, kids)
 
 You can build a category tree via **parent** and **sort_position**.  
 
