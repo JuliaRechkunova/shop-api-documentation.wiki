@@ -1,9 +1,9 @@
 We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
 
-# general filter
-* **category** - every article has at least one category (see category) link!
-* **brand** - every article has one brand (see brand) link!
-* **brandfamily** - every article can have a brand family (see brand) link!
+###  general filter
+* **category** - every article has at least one category (see [category](https://github.com/zalando/shop-api-documentation/wiki/Category))
+* **brand** - every article has one brand (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
+* **brandfamily** - every article can have a brand family (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
 * **size** - every article has at least one size (e.g.: S, M, L, one size, ...)
 * **color** - every article has one main color (e.g.: blue, black, white, yellow, green, red, ...)
 * **season** - every article has a season (spring/summer or autumn/winter)
@@ -14,7 +14,7 @@ We provide a set of different filter, but please note not all filters are useful
 * **sale** - articles can have a reduced price (true, false)
 * **upperMaterial** - most articles have an upper material (e.g.: canvas, leather, linen, wool, silk, ...)
 
-# filter for specific product groups
+### filter for specific product groups
 * **length** - can be used for trouser, jeans, skirt or dress (e.g.: 32, 34, short, long, ...)
 * **trouserRise** - can be used for trouser or jeans (low, normal, high)
 * **heelForm** - can be used for shoes (e.g.: flat, stiletto, wedge, ...)
