@@ -10,40 +10,57 @@ Tabelle einfügen
 ## Brands 
 We have a huge number of different brands, e.g. adidas, Nike, converse,...   
 
-Each article has one brand and each brand family has at least 2 brands. A brand family can have a different name than all assigned brands or a same name with one assigned brand.   
+Each article has one brand and a brand can have a brand family. A brand family can have a different name than all assigned brands or the same name with one assigned brand.   
 
-e.g.:
+We provide a list of active brands per app domain with following informations:
+
+**brands**
+* name
+* urlKey
+* logo_path
+* brand_family_name
+
+**brand families**
+* name
+* urlKey
+
+**e.g.:**
     
-brand family: adidas   
-assigned brands: adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR    
+**brand family:** adidas   
+**assigned brands:** adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR    
 
-brand family: Tiger of Sweden   
-assigned brands: Tiger of Sweden, Tiger of Sweden Jeans  
+**brand family:** Tiger of Sweden   
+**assigned brands:** Tiger of Sweden, Tiger of Sweden Jeans  
 
 
 ## Categories  
 We provide a list of categories per app domain with following informations:
-* display name
-* url_key
-* parent
+* displayName
+* urlKey
+* parentUrlKey
+* childUrlKeys
 * sort_position
 * suggested filter
 * type (default, sports, premium)
-* outlet
-* target group (women, men, kids)
+* is_outlet
+* is_hidden
+* targetGroup (women, men, kids)
 
-You can build a category tree via **parent** and **sort_position**.  
+You can build a category tree via **parentUrlKey**, ** childUrlKeys** and **sort_position**.  
 
 Not all filter are useful with every category (e.g. heel height filter for category shirts), therefore we have a list of **suggested filter** per category.  
 
 With **type** sports and premium you can find our categories with sports and premium assortment.
 
-All categories with **outlet** = true contains of articles from last seasons. 
+All categories with **is_outlet** = true contains of articles from last seasons. 
 
-Via **target group** you can identify women,men or kids categories.
+Via **targetGroup** you can identify women,men or kids categories.
 
 ## Filter   
-which filter  
+We provide a set of different filter, but please note not all filters are useful for all articles.  
+
+
+
 for what kind of articles  
 
 
