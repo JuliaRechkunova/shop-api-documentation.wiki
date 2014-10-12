@@ -63,9 +63,9 @@ Via **targetGroup** you can identify women,men or kids categories.
 We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
 
 **general filter**
-* **category** - every article has at least one category
-* **brand** - every article has one brand
-* **brandfamily** - every article can have a brand family
+* **category** - every article has at least one category (see category) link!
+* **brand** - every article has one brand (see brand) link!
+* **brandfamily** - every article can have a brand family (see brand) link!
 * **size** - every article has at least one size (e.g.: S, M, L, one size, ...)
 * **color** - every article has one main color (e.g.: blue, black, white, yellow, green, red, ...)
 * **season** - every article has a season (spring/summer or autumn/winter)
@@ -87,16 +87,15 @@ We provide a set of different filter, but please note not all filters are useful
 * **shaftHeight** - can be used for boots (low, mid, high, overknee)
 * **pattern** - can be used for blouse, shirts, t-shirts, dress, skirts, swimwear (e.g.: floral, polka dot, striped, ...)
 * **shirtCollar** - can be used for blouse, shirts, t-shirts, jumpers, cardigan (e.g.: button down, polo neck, round neck, ...)
-* **filling**
-* **gender**
-* **ageGroup**
-* **sports**
-* **technology**
-* **volume**
-* **den**
+* **filling** - can be used for shoes, coat, jacket (e.g.: cotton, leather, wool, down, ...)
+* **gender** - ????
+* **ageGroup** -????
+* **sports** - can be used for the sports assortment (e.g.: outdoor, running, football, golf, cycling, ski, ...) 
+* **technology** - can be used for the sports assortment (e.g.: ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...)
+* **volume** - can be used for bag packs in the sports assortment (e.g.: 0-15 L, 16-30 L, ...)
+* **den** - Denier is used as the measure of density of weave in tights (e.g.: 10, 15, 20, 40, ...)
 
-for what kind of articles  
-
+Übersicht mit Bildern ???
 
 ## Articles  
 
