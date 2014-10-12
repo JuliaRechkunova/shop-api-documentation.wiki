@@ -4,11 +4,8 @@ blabla einleitung
 
 host: api.zalando.com
 
-## App domains  
-You can choose a country-language combination by app domain ID. For legal reasons we have not all article or brand data in each country. Here an overview of provided app domains and some infos:   
-
-Tabelle einfügen   
-
+[**App domain**](https://github.com/zalando/shop-api-documentation/wiki/App-domain)
+  
 ## Brands 
 We have a huge number of different brands, e.g. adidas, Nike, converse,...   
 
