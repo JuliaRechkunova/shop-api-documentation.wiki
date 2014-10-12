@@ -1,6 +1,6 @@
 We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
 
-###  general filter
+## general filter
 * **category** - every article has at least one category (see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories))
 * **brand** - every article has one brand (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
 * **brandfamily** - every article can have a brand family (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
@@ -14,7 +14,7 @@ We provide a set of different filter, but please note not all filters are useful
 * **sale** - articles can have a reduced price (true, false)
 * **upperMaterial** - most articles have an upper material (e.g.: canvas, leather, linen, wool, silk, ...)
 
-### filter for specific product groups
+## filter for specific product groups
 * **length** - can be used for trouser, jeans, skirt or dress (e.g.: 32, 34, short, long, ...)
 * **trouserRise** - can be used for trouser or jeans (low, normal, high)
 * **heelForm** - can be used for shoes (e.g.: flat, stiletto, wedge, ...)
@@ -33,4 +33,4 @@ We provide a set of different filter, but please note not all filters are useful
 * **volume** - can be used for bag packs in the sports assortment (e.g.: 0-15 L, 16-30 L, ...)
 * **den** - Denier is used as the measure of density of weave in tights (e.g.: 10, 15, 20, 40, ...)
 
-Übersicht mit Bildern ???
+## examples
