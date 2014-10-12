@@ -4,19 +4,18 @@ Each article has one brand and a brand can have a brandfamily. A brandfamily can
 
 We provide a list of active brands per app domain with following informations:
 
-**brands**
+## brands
 * name
 * code
 * urlKey
 * logo_path
 * brand_family_name
 
-**brandfamilies**
+## brandfamilies
 * name
 * urlKey
 
-**e.g.:**
-    
+## examples 
 **brandfamily:** adidas   
 **assigned brands:** adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR    
 
