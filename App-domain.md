@@ -1,4 +1,5 @@
-You can choose a country-language combination by app domain. For legal reasons we have not all article or brand data in each country. Here an overview of provided app domains and some infos:   
+You can choose a country-language combination by app domain. For legal reasons we have not all [article](https://github.com/zalando/shop-api-documentation/wiki/Articles) or [brand](https://github.com/zalando/shop-api-documentation/wiki/Brands) data in each country.   
+Here an overview of provided app domains and some infos:   
 
 URL|LOCALE|SIZE CHART|CURRENCY|VAT|
 --- | --- | --- | --- | ---
