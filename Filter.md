@@ -6,15 +6,15 @@ We provide a set of different filter, but please note not all filters are useful
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |**brandfamily**|a brand can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
-|[**size**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|every article has at least one size|S, M, L, one size, ...|
-|[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|every article has one main color|blue, black, white, yellow, green, red, ...|
+|[**size**](https://github.com/zalando/shop-api-documentation/wiki/Filter#size)|every article has at least one size|S, M, L, one size, ...|
+|[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter#color)|every article has one main color|blue, black, white, yellow, green, red, ...|
 |**season**|every article has a season|spring/summer, autumn/winter|
 |**activationDate**|articles can have an activation date|this week, last week, last month|
 |new|
 |**price-from**|
 |**price-to**|
 |**sale**|articles can have a reduced price|true, false|
-|[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
+|[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ### size
 * every article has at least one size
@@ -49,4 +49,3 @@ We provide a set of different filter, but please note not all filters are useful
 |**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
 |**volume**|can be used for bag packs in the sports assortment|0-15 L, 16-30 L, ...|
 |**den**|Denier is used as the measure of density of weave in tights|10, 15, 20, 40, ...|
-
