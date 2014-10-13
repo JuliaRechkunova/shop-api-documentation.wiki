@@ -5,16 +5,29 @@ We provide a set of different filter, but please note not all filters are useful
 |---|---|---|
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
-|**brandfamily**|every article can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
-|**size**|every article has at least one size|S, M, L, one size, ...|
-|**color**|every article has one main color|blue, black, white, yellow, green, red, ...|
+|**brandfamily**|a brand can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
+|[**size**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|every article has at least one size|S, M, L, one size, ...|
+|[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|every article has one main color|blue, black, white, yellow, green, red, ...|
 |**season**|every article has a season|spring/summer, autumn/winter|
 |**activationDate**|articles can have an activation date|this week, last week, last month|
 |new|
 |**price-from**|
 |**price-to**|
 |**sale**|articles can have a reduced price|true, false|
-|**upperMaterial**|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
+|[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter/)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
+
+### size
+* every article has at least one size
+* size translations are available for EU, FR, UK, US, IT (different sizing systems)
+* e.g.: women shoes (EU: 39, FR: 39, UK: 5, US: 7.5, IT: 38), men shirts (EU: 41, FR:, UK: 16, US: L, IT: 50)
+
+### color
+* we map the article color to one of our 18 color families, which you can filter
+* black, brown, beige, grey, white, blue, petrol, turquoise, green, olive, yellow, orange, red, pink, purple, gold, silver, mulitcolored
+
+### upperMaterial
+* we map the article materials to upperMaterial families, which you can filter
+
 
 ## filter for specific product groups
 |filter|description|values|
@@ -37,4 +50,3 @@ We provide a set of different filter, but please note not all filters are useful
 |**volume**|can be used for bag packs in the sports assortment|0-15 L, 16-30 L, ...|
 |**den**|Denier is used as the measure of density of weave in tights|10, 15, 20, 40, ...|
 
-## examples
