@@ -15,8 +15,9 @@ A brandfamily can have a different name than all assigned brands or the same nam
 * urlKey
 
 ## examples 
-**brandfamily:** adidas   
-**assigned brands:** adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR    
 
-**brandfamily:** Tiger of Sweden   
-**assigned brands:** Tiger of Sweden, Tiger of Sweden Jeans  
+|**brandfamily**|**assigned brands**|
+|---|---|
+|adidas|adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR|
+|Tiger of Sweden|Tiger of Sweden, Tiger of Sweden Jeans|
+ 
