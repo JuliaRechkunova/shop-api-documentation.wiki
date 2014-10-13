@@ -1,36 +1,40 @@
 We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
 
 ## general filter
-* **category** - every article has at least one category (see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories))
-* **brand** - every article has one brand (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
-* **brandfamily** - every article can have a brand family (see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands))
-* **size** - every article has at least one size (e.g.: S, M, L, one size, ...)
-* **color** - every article has one main color (e.g.: blue, black, white, yellow, green, red, ...)
-* **season** - every article has a season (spring/summer or autumn/winter)
-* **activationDate** - articles can have an activation date (this week, last week, last month)
-* new????
-* **price-from** - 
-* **price-to** - 
-* **sale** - articles can have a reduced price (true, false)
-* **upperMaterial** - most articles have an upper material (e.g.: canvas, leather, linen, wool, silk, ...)
+|filter|infos|values|
+|---|---|---|
+|**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
+|**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
+|**brandfamily**|every article can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
+|**size**|every article has at least one size|S, M, L, one size, ...|
+|**color**|every article has one main color|blue, black, white, yellow, green, red, ...|
+|**season**|every article has a season|spring/summer, autumn/winter|
+|**activationDate**|articles can have an activation date|this week, last week, last month|
+|new|
+|**price-from**|
+|**price-to**|
+|**sale**|articles can have a reduced price|true, false|
+|**upperMaterial**|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ## filter for specific product groups
-* **length** - can be used for trouser, jeans, skirt or dress (e.g.: 32, 34, short, long, ...)
-* **trouserRise** - can be used for trouser or jeans (low, normal, high)
-* **heelForm** - can be used for shoes (e.g.: flat, stiletto, wedge, ...)
-* **heelHeight** - can be used for shoes (low, mid, high)
-* **shoeFastener** - can be used for shoes (belt, buckle, lacing, open, velcro, zipper)
-* **shoeToecap** - can be used for shoes (open, pointed, round, square)
-* **shaftWidth** - can be used for boots (S, M, L)
-* **shaftHeight** - can be used for boots (low, mid, high, overknee)
-* **pattern** - can be used for blouse, shirts, t-shirts, dress, skirts, swimwear (e.g.: floral, polka dot, striped, ...)
-* **shirtCollar** - can be used for blouse, shirts, t-shirts, jumpers, cardigan (e.g.: button down, polo neck, round neck, ...)
-* **filling** - can be used for shoes, coat, jacket (e.g.: cotton, leather, wool, down, ...)
-* **gender** - ????
-* **ageGroup** -????
-* **sports** - can be used for the sports assortment (e.g.: outdoor, running, football, golf, cycling, ski, ...) 
-* **technology** - can be used for the sports assortment (e.g.: ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...)
-* **volume** - can be used for bag packs in the sports assortment (e.g.: 0-15 L, 16-30 L, ...)
-* **den** - Denier is used as the measure of density of weave in tights (e.g.: 10, 15, 20, 40, ...)
+|filter|infos|values|
+|---|---|---|
+|**length**|can be used for trouser, jeans, skirt or dress|32, 34, short, long, ...|
+|**trouserRise**|can be used for trouser or jeans|low, normal, high|
+|**heelForm**|can be used for shoes|flat, stiletto, wedge, ...|
+|**heelHeight**|can be used for shoes|low, mid, high|
+|**shoeFastener**|can be used for shoes|belt, buckle, lacing, open, velcro, zipper|
+|**shoeToecap**|can be used for shoes|open, pointed, round, square|
+|**shaftWidth**|can be used for boots|S, M, L|
+|**shaftHeight**|can be used for boots|low, mid, high, overknee|
+|**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polka dot, striped, ...|
+|**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|button down, polo neck, round neck, ...|
+|**filling**|can be used for shoes, coat, jacket|cotton, leather, wool, down, ...|
+|**gender**|
+|**ageGroup**|
+|**sports**|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
+|**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
+|**volume**|can be used for bag packs in the sports assortment|0-15 L, 16-30 L, ...|
+|**den**|Denier is used as the measure of density of weave in tights|10, 15, 20, 40, ...|
 
 ## examples
