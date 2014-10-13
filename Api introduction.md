@@ -1,8 +1,10 @@
 # Welcome to the Zalando SE public api documentation!
 
-blabla einleitung
+This is a content-related documentation, you will find a technical documentation here: 
+
 
 host: api.zalando.com
+
 
 [**App domain**](https://github.com/zalando/shop-api-documentation/wiki/App-domain)
   
