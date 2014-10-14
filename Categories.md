@@ -13,7 +13,7 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 |**is_hidden**|category is not shown online, all articles from that category are in the parent category|true, false|
 |**targetGroup**|identify women,men or kids categories|WOMEN, MEN, KIDS|
 
-
+**API:** [categories](https://api.zalando.com/categories)
 
 
 
