@@ -1,5 +1,5 @@
-We provide a list of categories per [app domain](https://github.com/zalando/shop-api-documentation/wiki/App-domain) with following informations:   
-(please note, app domains can have different categrie structures because of legal reasons or language differeces)   
+We provide a list of categories per [language](https://github.com/zalando/shop-api-documentation/wiki/Language) with following informations:   
+(please note, there can be different categrie structures because of legal reasons or language differeces)   
 
 |field|description|values|
 |---|---|---|
