@@ -6,7 +6,7 @@ This is a content-related documentation, you will find a technical documentation
 host: api.zalando.com
 
 
-[**App domain**](https://github.com/zalando/shop-api-documentation/wiki/App-domain)
+
 
 [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
   
@@ -15,3 +15,5 @@ host: api.zalando.com
 [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
 [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
+
+[**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
