@@ -5,7 +5,7 @@ The Zalando SE public API was created to give a programmatic access to Zalando w
 This is a content-related documentation, you will find a technical documentation here: 
 
 
-**API:** [**api.zalando.com**](https://api.zalando.com/)
+### API: [api.zalando.com](https://api.zalando.com/)
 
 
 [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
