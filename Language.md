@@ -1,7 +1,7 @@
 You can choose a language-country combination (locale). en_GB is the default value.
 
 Which locale will depend on a content type negotiation. The API will look at the 'Accept' header on the HTTPS request.   
-Accept-Language: de-DE
+**Accept-Language: de-DE**
 
 For legal reasons we have not all [article](https://github.com/zalando/shop-api-documentation/wiki/Articles) or [brand](https://github.com/zalando/shop-api-documentation/wiki/Brands) data in each language.     
 
