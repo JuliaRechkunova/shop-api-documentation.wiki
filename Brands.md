@@ -20,4 +20,5 @@ A brandfamily can have a different name than all assigned brands or the same nam
 |---|---|
 |adidas|adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR|
 |Tiger of Sweden|Tiger of Sweden, Tiger of Sweden Jeans|
- 
+
+## API: [brands](https://api.zalando.com/brands) 
