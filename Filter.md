@@ -63,4 +63,4 @@ We provide a set of different filter, but please note not all filters are useful
 * we map 34 different sport types to 19 sport families, which you can filter
 * outdoor, running, fitnes, football, ski, snowboard, tennis, beach/surf, volleyball, handball, basketball, golf, cycling, riding, sailing, skating, badminton, swimming, dance
 
-
+### API: [filter](https://api.zalando.com/filters)
