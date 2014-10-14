@@ -1,6 +1,5 @@
 
 
-
 * name
 * sku
 * color
@@ -9,6 +8,4 @@
 * image_url
 * price
 
-model  
-confic  
-simple  
+SKU: The Stock Keeping Unit (SKU) describes an article stored in one of our warehouses. Within our systems we use it to distinctly identify an article. A SKU is alphanumerical.
