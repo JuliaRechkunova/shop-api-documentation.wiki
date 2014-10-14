@@ -8,12 +8,12 @@ We provide a set of different filter, but please note not all filters are useful
 |**brandfamily**|a brand can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |[**size**](https://github.com/zalando/shop-api-documentation/wiki/Filter#size)|every article has at least one size|S, M, L, one size, ...|
 |[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter#color)|every article has one main color|blue, black, white, yellow, green, red, ...|
-|**season**|every article has a season|spring/summer, autumn/winter|
+|**season**|every article has a season|summer, winter, allSeason|
 |**activationDate**|articles can have an activation date|this week, last week, last month|
 |new|
 |**price-from**|
 |**price-to**|
-|**sale**|articles can have a reduced price|true, false|
+|**sale**|articles can have a reduced price|sale, nonSale|
 |[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ## filter for specific product groups
@@ -21,20 +21,20 @@ We provide a set of different filter, but please note not all filters are useful
 |---|---|---|
 |**length**|can be used for trouser, jeans, skirt or dress|32, 34, short, long, ...|
 |**trouserRise**|can be used for trouser or jeans|low, normal, high|
-|**heelForm**|can be used for shoes|flat, stiletto, wedge, ...|
-|**heelHeight**|can be used for shoes|low, mid, high|
+|**heelForm**|can be used for shoes|block, flat, penny, wedge, ...|
+|**heelHeight**|can be used for shoes|xs, s, m, l, xl|!!!
 |**shoeFastener**|can be used for shoes|belt, buckle, lacing, open, velcro, zipper|
 |**shoeToecap**|can be used for shoes|open, pointed, round, square|
-|**shaftWidth**|can be used for boots|S, M, L|
-|**shaftHeight**|can be used for boots|low, mid, high, overknee|
-|**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polka dot, striped, ...|
-|**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|button down, polo neck, round neck, ...|
+|**shaftWidth**|can be used for boots|s, m, l|
+|**shaftHeight**|can be used for boots|xs, s, m, l, xl, xxl|!!!
+|**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polkaDot, striped, ...|
+|**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|buttonDown, poloNeck, roundNeck, vNeck, ...|
 |**filling**|can be used for shoes, coat, jacket|cotton, leather, wool, down, ...|
-|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|bit mask|
-|[**ageGroup**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|bit mask|
+|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|male, female|!!!
+|**ageGroup**|can be used for the kids assortment|babies, kids, teen, adult|!!!
 |[**sports**](https://github.com/zalando/shop-api-documentation/wiki/Filter#sports)|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
 |**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
-|**volume**|can be used for bag packs in the sports assortment|0-15 L, 16-30 L, ...|
+|**volume**|can be used for bag packs in the sports assortment|smallest, small, medium, large, largest|
 |**den**|Denier is used as the measure of density of weave in tights|10, 15, 20, 40, ...|
 
 
@@ -50,17 +50,8 @@ We provide a set of different filter, but please note not all filters are useful
 ### upperMaterial
 * we map the article materials to upperMaterial families, which you can filter
 
-### gender and ageGroup
-|value|bit|
-|---|---|
-|male|1|
-|female|2|
-|baby|4|
-|kids|8|
-|teens|16|
-
 ### sports
 * we map 34 different sport types to 19 sport families, which you can filter
-* outdoor, running, fitnes, football, ski, snowboard, tennis, beach/surf, volleyball, handball, basketball, golf, cycling, riding, sailing, skating, badminton, swimming, dance
+* outdoor, running, fitnes, football, skiSnow, snowboard, tennis, beach, volleyball, handball, basketball, golf, cycling, riding, sailing, skate, badminton, swimming, dance
 
 ### API: [filter](https://api.zalando.com/filters)
