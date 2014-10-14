@@ -12,11 +12,11 @@ This is a content-related documentation, you will find a technical documentation
 The API should be a service tied to the Zalando shop. Suppose you are using Zalando UK shop (http://www.zalando.co.uk) as default. You can change this [here](https://github.com/zalando/shop-api-documentation/wiki/Language). 
 
 The API would be accessible with some URL like the following:
-https://<api-address>/<operation>
+https://api.zalando.com/{operation}
 
 The API is ready to answer both GET and POST HTTPS methods.
 
-When explaining the syntax and operations provided by the API we won't write the full URL, as in the last example. Instead, we will specify only the part from /<operation>
+When explaining the syntax and operations provided by the API we won't write the full URL, as in the last example. Instead, we will specify only the part from /{operation}
 
 Zalando is a web retailer with presence in several countries. For each of these countries the shop has its language-country combination (locale), catalog of articles, theme, etc, i.e., there is a different site for each country.
 
