@@ -20,6 +20,7 @@ When explaining the syntax and operations provided by the API we won't write the
 
 Zalando is a web retailer with presence in several countries. For each of these countries the shop has its language-country combination (locale), catalog of articles, theme, etc, i.e., there is a different site for each country.
 
+### Operations
 
 [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
   
