@@ -30,8 +30,8 @@ We provide a set of different filter, but please note not all filters are useful
 |**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polka dot, striped, ...|
 |**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|button down, polo neck, round neck, ...|
 |**filling**|can be used for shoes, coat, jacket|cotton, leather, wool, down, ...|
-|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender)|can be used for the kids assortment|bit mask|
-|[**ageGroup**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender)|can be used for the kids assortment|bit mask|
+|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|bit mask|
+|[**ageGroup**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|bit mask|
 |[**sports**](https://github.com/zalando/shop-api-documentation/wiki/Filter#sports)|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
 |**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
 |**volume**|can be used for bag packs in the sports assortment|0-15 L, 16-30 L, ...|
