@@ -6,7 +6,7 @@ Each [article](https://github.com/zalando/shop-api-documentation/wiki/Articles) 
 
 This operation brings a list of all available brands, the following information will be presented:
 
-|operation template|description|
+|value|description|
 |---|---|
 |**name**|the human readable name of the brand|
 |**code**|a code that uniquely identifies the brand|
