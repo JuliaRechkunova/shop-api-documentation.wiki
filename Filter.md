@@ -1,7 +1,7 @@
 We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
 
 ## general filter
-|filter|description|values|
+|value|description|key|
 |---|---|---|
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
@@ -17,7 +17,7 @@ We provide a set of different filter, but please note not all filters are useful
 |[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ## filter for specific product groups
-|filter|description|values|
+|value|description|key|
 |---|---|---|
 |**length**|can be used for trouser, jeans, skirt or dress|32, 34, short, long, ...|
 |**trouserRise**|can be used for trouser or jeans|low, normal, high|
