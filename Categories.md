@@ -5,7 +5,7 @@ One thing to notice about categories is that articles can relate to several cate
 We provide a list of categories per [language](https://github.com/zalando/shop-api-documentation/wiki/Language) with following informations:   
 (please note, there can be different categrie structures because of legal reasons or language differeces)   
 
-|value|description|
+|key|description|
 |---|---|---|
 |**displayName**|human readable name of the category|
 |**urlKey**|the URL key of the category|
