@@ -3,11 +3,11 @@
 The Zalando SE public API was created to give a programmatic access to Zalando web shop and allow the most basic operations, such as looking for articles, categories, filters or brands being offered and accessing details about them.
 
 ### API: [api.zalando.com](https://api.zalando.com/)
-The API was designed to be a RESTful web service. This means that it uses standard HTTPS protocol to perform RPC function calls. The result of these calls would be some data encoded in JSON. For simple tests, one could call the API directly from a regular Web browser. In real world we would have some client application doing requests to the API and parsing the results. As the API was designed to interact with another application and not with a human actor, it is important to have a clear definition of the expected requests and responses, so a client code could reliably interact with the API.
+The API was designed to be a RESTful web service. This means that it uses standard HTTPS protocol to perform RPC function calls. The result of these calls would be some data encoded in JSON. For simple tests, one could call the API directly from a regular Web browser. As the API was designed to interact with another application and not with a human actor, it is important to have a clear definition of the expected requests and responses, so a client code could reliably interact with the API.
 
-The aim of this manual is to define in detail what requests are expected by the API and the responses that should be generated. We don't intend to explain internals of Zalando code structures but we believe that the API is clear and independent enough to be understood without those informations.
+The aim of this manual is to define in detail what requests are expected by the API and the responses that should be generated. 
 
-This is a content-related documentation, you will find a technical documentation here: !!!!!!!
+This is a content-related documentation, you will find a technical documentation here: link to technical docu!!!!!!!
 
 ### Access the API
 
