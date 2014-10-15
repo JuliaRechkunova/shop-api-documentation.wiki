@@ -33,3 +33,5 @@ Zalando is a web retailer with presence in several countries. For each of these 
 * [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
 * [**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
+
+* [**Search**](https://github.com/zalando/shop-api-documentation/wiki/Search)
