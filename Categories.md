@@ -7,16 +7,15 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 
 |key|description|
 |---|---|---|
-|**displayName**|human readable name of the category|
+|**name**|human readable name of the category|
 |**urlKey**|the URL key of the category|
 |**parentUrlKey**|the urlKey of the parent category of this iteme|
 |**childUrlKeys**|urlKey of subcategories of the categor|
-|**suggestedFilter**|Not all [filter](https://github.com/zalando/shop-api-documentation/wiki/Filter) are useful with every category (e.g. _heel height_ filter for category _shirts_), therefore we have a list of _suggestedFilter_ per category.||
 |**type**|categories with sports and premium assortment|
-|**is_outlet**|categories that contains articles from last seasons|
-|**is_hidden**|category is not shown online, all articles from that category are in the parent category|
+|**outlet**|categories that contains articles from last seasons|
+|**hidden**|category is not shown online, all articles from that category are in the parent category|
 |**targetGroup**|identify WOMEN, MEN or KIDS categories|
-
+|**suggestedFilter**|Not all [filter](https://github.com/zalando/shop-api-documentation/wiki/Filter) are useful with every category (e.g. _heel height_ filter for category _shirts_), therefore we have a list of _suggestedFilter_ per category.||
 ### API: [categories](https://api.zalando.com/categories)
 
 
