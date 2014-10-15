@@ -22,12 +22,12 @@ Zalando is a web retailer with presence in several countries. For each of these 
 
 ### Operations
 
-[**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
+* [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
   
-[**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
+* [**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
 
-[**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
+* [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
-[**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
+* [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
-[**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
+* [**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
