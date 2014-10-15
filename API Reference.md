@@ -40,7 +40,7 @@ GET /brands
 |---|---|---|
 |name|string|Filters brands by its name or brand family name containing the given string (ignoring case)|
 
-**Example:** `/brands?name=nike&page=1&pageSize=2`
+**Example:** [`https://api.zalando.com/brands?name=nike&page=1&pageSize=2`](https://api.zalando.com/brands?name=nike&page=1&pageSize=2)
 
 **Response**
 ```javascript
@@ -74,7 +74,7 @@ GET /brands
 ```
 GET /brands/{code}
 ```
-**Example:** `/brands/N12`
+**Example:** [`https://api.zalando.com/brands/N12`](https://api.zalando.com/brands/N12)
 
 **Response**
 ```javascript
@@ -96,6 +96,8 @@ GET /brands/{code}
 ```
 GET /filters
 ```
+**Example:** [`https://api.zalando.com/filters`](https://api.zalando.com/filters)
+
 **Response**
 ```javascript
 [
@@ -125,4 +127,34 @@ GET /filters
     "values": []
   }
 ]
+```
+***
+### Get a single filter
+```
+GET /filters/{name}
+```
+**Example:** [`https://api.zalando.com/filters/ageGroup`](https://api.zalando.com/filters/ageGroup)
+
+**Response**
+```javascript
+{
+  "name": "ageGroup",
+  "multiValue": true,
+  "type": "enum",
+  "values": [
+    {
+      "key": "babies",
+      "displayName": "babies"
+    },{
+      "key": "kids",
+      "displayName": "kids"
+    },{
+      "key": "teen",
+      "displayName": "teen"
+    },{
+      "key": "adult",
+      "displayName": "adult"
+    }
+  ]
+}
 ```
