@@ -1,6 +1,6 @@
 The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination and present detailed information about it. The [search](https://github.com/zalando/shop-api-documentation/wiki/Search) operation also returns information about articles but with less detail.
 
-|value|description|
+|key|description|
 |---|---|
 |name|human readable name of the article in the language|
 |sku|the SKU of the article|
