@@ -10,8 +10,8 @@ This operation brings a list of all available brands, the following information 
 |---|---|
 |**name**|the human readable name of the brand|
 |**code**|a code that uniquely identifies the brand|
-|**urlKey**|the part of the URL used in the Web shop to present the articles of the brand|
-|**logo_path**|if present it will be a complete URL pointing to a picture of the brand logo|
+|**shopUrl**|the part of the URL used in the Web shop to present the articles of the brand|
+|**logoUrl**|if present it will be a complete URL pointing to a picture of the brand logo|
 |**brandFamily**|if present it will show the assigned brandFamily name|
 
 ### Brandfamilies
@@ -20,7 +20,7 @@ A brandFamily can have a different name than all assigned brands or the same nam
 |value|description|
 |---|---|
 |**name**|the human readable name of the brandFamily|
-|**urlKey**|the part of the URL used in the Web shop to present the articles of the brandFamily|
+|**shopUrl**|the part of the URL used in the Web shop to present the articles of the brandFamily|
 
 ### examples 
 
