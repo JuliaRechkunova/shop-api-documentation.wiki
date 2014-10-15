@@ -1,6 +1,20 @@
+1. [Overview](#overview)
+  1. [Country and language selection](#country-and-language-selection)
+  2. [Pagination](#pagination)
+2. [Resources](#resources)
+  1. [Brands](#brands)
+  2. [Filters](#filters)
+
+# Overview
+This describes the resources that make up the official Zalando API.
+
+All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON. Blank fields are included as `null` instead of being omitted.
+
+## Country and language selection
+
 ## Pagination
 
-Except for [`/filters`](#get-all-filters) all resources will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
+Requests that return multiple items (except [`/filters`](#get-all-filters)) will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
 
 **Response**
 ```javascript
@@ -13,6 +27,7 @@ Except for [`/filters`](#get-all-filters) all resources will be paginated to 20 
 }
 ```
 
+# Resources
 ## Brands
 
 ### Get all brands
