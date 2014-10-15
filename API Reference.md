@@ -1,6 +1,6 @@
 ## Pagination
 
-Except for [[`/filters`|Filters]] all resources will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
+Except for [[`/filters`|API-Reference#get-all-filters]] all resources will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
 
 **Response**
 ```javascript
