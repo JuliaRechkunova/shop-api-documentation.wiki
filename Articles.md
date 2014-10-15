@@ -9,7 +9,7 @@ The purpose of this operation is to peek one single article on a given [language
 |color|the specific color of the article, like 'dark gray'|
 |colorFamily|generic color of the article, like 'gray'|
 |otherColors|a collection with the SKU of similar articles but in different colors|
-|image_url|brings the images of the article|
+|imageUrl|brings the images of the article|
 |price|current price of the article|
 |priceOriginal|original price of the article, without discounts|
 |category|a collection with the URL key of each category related to the article|
