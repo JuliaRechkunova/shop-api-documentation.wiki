@@ -9,6 +9,8 @@ The aim of this manual is to define in detail what requests are expected by the 
 
 This is a content-related documentation, you will find a technical documentation here: !!!!!!!
 
+### Access the API
+
 The API should be a service tied to the Zalando shop. Suppose you are using Zalando UK shop (http://www.zalando.co.uk) as default. Of corse you can change the [language/country] (https://github.com/zalando/shop-api-documentation/wiki/Language). 
 
 The API would be accessible with some URL like the following:
