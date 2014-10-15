@@ -5,15 +5,16 @@ We provide a set of different filter, but please note not all filters are useful
 |---|---|---|
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
-|**brandfamily**|a brand can have a brand family|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
+|**brandfamily**|a brand can have a brandFamily|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |[**size**](https://github.com/zalando/shop-api-documentation/wiki/Filter#size)|every article has at least one size|S, M, L, one size, ...|
-|[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter#color)|every article has one main color|blue, black, white, yellow, green, red, ...|
+|[**color**](https://github.com/zalando/shop-api-documentation/wiki/Filter#color)|every article has a main color, which |blue, black, which maps to 18 colorFamilies you can filter|black, yellow, green, red, ...|
 |**season**|every article has a season|summer, winter, allSeason|
 |**activationDate**|articles can have an activation date|this week, last week, last month|
 |new|
-|**price-from**|
-|**price-to**|
+|**price**|
 |**sale**|articles can have a reduced price|sale, nonSale|
+|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|every article has a gender male + female or null means unisex|male, female|
+|**ageGroup**|every article has at least one ageGroup|babies, kids, teen, adult|
 |[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ## filter for specific product groups
@@ -30,12 +31,10 @@ We provide a set of different filter, but please note not all filters are useful
 |**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polkaDot, striped, ...|
 |**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|buttonDown, poloNeck, roundNeck, vNeck, ...|
 |**filling**|can be used for shoes, coat, jacket|cotton, leather, wool, down, ...|
-|[**gender**](https://github.com/zalando/shop-api-documentation/wiki/Filter#gender-and-agegroup)|can be used for the kids assortment|male, female|!!!
-|**ageGroup**|can be used for the kids assortment|babies, kids, teen, adult|!!!
 |[**sports**](https://github.com/zalando/shop-api-documentation/wiki/Filter#sports)|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
 |**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
 |**volume**|can be used for bag packs in the sports assortment|smallest, small, medium, large, largest|
-|**den**|Denier is used as the measure of density of weave in tights|10, 15, 20, 40, ...|
+|**den**|Denier is used as the measure of density of weave in tights|den15, den20, den40, ...|
 
 
 ### size
