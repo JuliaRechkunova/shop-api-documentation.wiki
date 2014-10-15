@@ -17,7 +17,7 @@ This operation brings a list of all available brands, the following information 
 ### brandfamilies
 A brandfamily can have a different name than all assigned brands or the same name with one assigned brand.
 
-|operation template|description|
+|value|description|
 |---|---|
 |**name**|the human readable name of the brandfamily|
 |**urlKey**|the part of the URL used in the Web shop to present the articles of the brandfamily|
