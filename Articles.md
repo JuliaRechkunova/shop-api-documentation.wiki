@@ -15,8 +15,6 @@ The purpose of this operation is to peek one single article on a given [language
 |category|a collection with the URL key of each category related to the article|
 |description|if present short descriptive text about the article|
 |averageRating|A number ranging from 0 to 5 with the average of the ratings provided by customer reviews over the article. If there are no reviews for the article, the rating will be 0 by default.|
-|reviews|customer reviews over the article. The list presents reviews not only for the queried article itself, but also reviews for articles of  otherColors.|
-|simples||
 
 Some concepts related to articles must be explained in advance:
 
