@@ -244,7 +244,7 @@ GET /articles?{filters}
 {
 }
 ```
-User the [`/filters`](#get-all-filters) to create the search query.
+User any number of filters from [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
 
 ***
 ### Get article details
