@@ -5,6 +5,7 @@
   1. [Brands](#brands)
   2. [Categories](#categories)
   3. [Filters](#filters)
+  4. [Articles](#articles)
 
 # Overview
 This describes the resources that make up the official Zalando API.
@@ -225,5 +226,32 @@ GET /filters/{name}
       "displayName": "adult"
     }
   ]
+}
+```
+<br><br>
+## Articles
+### Search articles
+```
+GET /articles?{filters}
+```
+**Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&category=womens-shoes&page=1&pageSize=2)
+
+**Response**
+```javascript
+{
+}
+```
+TODO: Query
+
+***
+### Get article details
+```
+GET /articles/{sku}
+```
+**Example:** [`https://api.zalando.com/articles/N1241A0BM-A11`](https://api.zalando.com/articles/N1241A0BM-A11)
+
+**Response**
+```javascript
+{
 }
 ```
