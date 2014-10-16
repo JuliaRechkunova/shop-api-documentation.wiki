@@ -242,7 +242,7 @@ GET /articles?{filters}
 {
 }
 ```
-TODO: Query
+
 
 ***
 ### Get article details
