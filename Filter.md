@@ -1,6 +1,17 @@
-We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefore we provide here a list of [general filter](https://github.com/zalando/shop-api-documentation/wiki/Filter#general-filter)  for all articles and [filter](https://github.com/zalando/shop-api-documentation/wiki/Filter#filter-for-specific-product-groups) which are more for specific article groups.
+* [Overview](#overview)
+* [General filter](#general-filter)
+* [Specific filter](#specific-filter)
+* [API](#api)
+ * [Get all filters](#get-all-filters)
+ * [Get a single filter](#get-a-single-filter)
+* [Additional infos](#additional-infos)
+ * [upperMaterial](#uppermaterial)
+ * [sports](#sports)
 
-## general filter
+## Overview
+We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefore we provide here a list of [general filter](#general-filter)  for all articles and [filter](#specific-filter) which are more for specific article groups.
+
+## General filter
 |key|description|value|
 |---|---|---|
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
@@ -14,9 +25,11 @@ We provide a set of different filter, but please note not all filters are useful
 |**sale**|articles can have a reduced price|sale, nonSale|
 |**gender**|every article has a gender male + female or null means unisex|male, female|
 |**ageGroup**|every article has at least one ageGroup|babies, kids, teen, adult|
-|[**upperMaterial**](https://github.com/zalando/shop-api-documentation/wiki/Filter#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
+|[**upperMaterial**](#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
-## filter for specific product groups
+## Specific filter
+These filters are not for all products available (see description). 
+
 |key|description|value|
 |---|---|---|
 |**length**|can be used for trouser, jeans, skirt or dress|32, 34, short, long, ...|
@@ -30,17 +43,95 @@ We provide a set of different filter, but please note not all filters are useful
 |**pattern**|can be used for blouse, shirts, t-shirts, dress, skirts, swimwear|floral, polkaDot, striped, ...|
 |**shirtCollar**|can be used for blouse, shirts, t-shirts, jumpers, cardigan|buttonDown, poloNeck, roundNeck, vNeck, ...|
 |**filling**|can be used for shoes, coat, jacket|cotton, leather, wool, down, ...|
-|[**sports**](https://github.com/zalando/shop-api-documentation/wiki/Filter#sports)|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
+|[**sports**](#sports)|can be used for the sports assortment|outdoor, running, football, golf, cycling, ski, ...| 
 |**technology**|can be used for the sports assortment|ClimaCool (Adidas), Dri-Fit (Nike), Goretex, ...|
 |**volume**|can be used for bag packs in the sports assortment|smallest, small, medium, large, largest|
 |**den**|Denier is used as the measure of density of weave in tights|den15, den20, den40, ...|
 
+## API
+[https://api.zalando.com/filters](https://api.zalando.com/filters)
 
+### Get all filters
+```
+GET /filters
+```
+**Example:** [`https://api.zalando.com/filters`](https://api.zalando.com/filters)
+
+**Response**
+```javascript
+[
+  {
+    "name": "ageGroup",
+    "multiValue": true,
+    "type": "enum",
+    "values": [
+      {
+        "key": "babies",
+        "displayName": "babies"
+      },{
+        "key": "kids",
+        "displayName": "kids"
+      },{
+        "key": "teen",
+        "displayName": "teen"
+      },{
+        "key": "adult",
+        "displayName": "adult"
+      }
+    ]
+  }, {
+    "name": "brand",
+    "multiValue": true,
+    "type": "key",
+    "values": []
+  }
+]
+```
+There are different types of filter:
+
+|Type|Description|Example|
+|---|---|---|
+|`enum`|An `enum` filter will only accept values from the provided `values` list.|`ageGroup=adult`|
+|`key`|Used for `brand`, `brandFamily` and `category` filter. The filter value is expected to be the key of a brand, brandFamily or category.|`brand=N12`<br>`brandFamily=nike`<br>`category=womens-shoes`|
+|`range`|User for `price` filter. The filter value is expected to be in this format '[price from]-[price to]'. Currently only full integer prices are supported. Use `*` as a placeholder for open ended searches.|`price=10-30`<br>`price=*-100`<br>`price=25-*`|
+|`string`|User for `size` and `length` filter. Depending on the category and searched articles these filters can have different values.|`size=xxl`<br>`size=43`<br>`length=36`|
+
+If `multiValue` is `true` than this filter can be used more then once in a search request. 
+
+### Get a single filter
+```
+GET /filters/{name}
+```
+**Example:** [`https://api.zalando.com/filters/ageGroup`](https://api.zalando.com/filters/ageGroup)
+
+**Response**
+```javascript
+{
+  "name": "ageGroup",
+  "multiValue": true,
+  "type": "enum",
+  "values": [
+    {
+      "key": "babies",
+      "displayName": "babies"
+    },{
+      "key": "kids",
+      "displayName": "kids"
+    },{
+      "key": "teen",
+      "displayName": "teen"
+    },{
+      "key": "adult",
+      "displayName": "adult"
+    }
+  ]
+}
+```
+
+## Additional infos
 ### upperMaterial
 * we map the article materials to upperMaterial families, which you can filter
 
 ### sports
 * we map 34 different sport types to 19 sport families, which you can filter
 * outdoor, running, fitnes, football, skiSnow, snowboard, tennis, beach, volleyball, handball, basketball, golf, cycling, riding, sailing, skate, badminton, swimming, dance
-
-### API: [filter](https://api.zalando.com/filters)
