@@ -2,21 +2,20 @@ The purpose of this operation is to peek one single article on a given [language
 
 |key|description|
 |---|---|
-|name|human readable name of the article in the language|
-|sku|the SKU of the article|
+|****name****|human readable name of the article in the language (supplier name - article classification - specific color)|
+|[**sku**](https://github.com/zalando/shop-api-documentation/wiki/Articles#Sku)|the SKU of the article|
 |urlKey|the URL key to access the article directly on the shop|
-|brandCode|the code of the brand to which the article belongs|
-|color|the specific color of the article, like 'dark gray'|
-|colorFamily|generic color of the article, like 'gray'|
+|[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
+|**colorFamily**|generic color of the article, like 'gray'|
 |otherColors|a collection with the SKU of similar articles but in different colors|
-|imageUrl|brings the images of the article|
-|price|current price of the article|
-|priceOriginal|original price of the article, without discounts|
+|**image**|brings the images of the article (detail or thumbnail)|
+|**price**|current price of the article|
+|**priceOriginal**|original price of the article, without discounts|
 |category|a collection with the URL key of each category related to the article|
 |description|if present short descriptive text about the article|
 |averageRating|A number ranging from 0 to 5 with the average of the ratings provided by customer reviews over the article. If there are no reviews for the article, the rating will be 0 by default.|
 |reviews|customer reviews over the article. The list presents reviews not only for the queried article itself, but also reviews for articles of  otherColors.|
-|sizes||
+|**sizes**|all available sizes of that article|
 |simples||
 
 Some concepts related to articles must be explained in advance:
