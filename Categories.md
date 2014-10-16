@@ -15,7 +15,7 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 |**outlet**|categories that contains articles from last seasons|
 |**hidden**|category is not shown online, all articles from that category are in the parent category|
 |**targetGroup**|identify WOMEN, MEN or KIDS categories|
-|**suggestedFilter**|Not all [filter](https://github.com/zalando/shop-api-documentation/wiki/Filter) are useful with every category (e.g. _heel height_ filter for category _shirts_), therefore we have a list of _suggestedFilter_ per category.||
+
 ### API: [categories](https://api.zalando.com/categories)
 
 
