@@ -128,7 +128,7 @@ GET /filters
   }
 ]
 ```
-There are 3 types of filter:
+There are different types of filter:
 
 |Type|Description|Example|
 |---|---|---|
