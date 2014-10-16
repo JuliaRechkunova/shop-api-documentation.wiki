@@ -237,7 +237,7 @@ GET /filters/{name}
 ```
 GET /articles?{filters}
 ```
-User any number of filters from [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
+Use any number and combination of [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
 
 **Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
 
@@ -265,13 +265,12 @@ GET /articles/{sku}
 ```
 GET /facets?{filters}
 ```
-Same parameter as [`/articles`](#search-articles). No pagination.
+Use any number and combination of [`/filters`](#get-all-filters) to create the search query (like for [`/articles`](#search-articles) search). Facets don't support pagination.
 
-TODO: more description here!!
 **Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes)
 
 **Response**
 ```javascript
-{
-}
+[
+]
 ```
