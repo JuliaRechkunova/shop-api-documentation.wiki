@@ -7,13 +7,15 @@ The purpose of this operation is to peek one single article on a given [language
 |[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
 |[**colorFamily**](https://github.com/zalando/shop-api-documentation/wiki/Articles#color)|generic color of the article, like 'gray'|
 |otherColors|a collection with the SKU of similar articles but in different colors|
-|urlKey|the URL key to access the article directly on the shop|
-|**image**|brings the images of the article (detail or thumbnail)|
 |**price**|current price of the article|
 |**priceOriginal**|original price of the article, without discounts|
 |[**sizes**](https://github.com/zalando/shop-api-documentation/wiki/Articles#size)|all available sizes of that article|
-|category|a collection with the URL key of each category related to the article|
-|description|if present short descriptive text about the article|
+|**url**|the URL key to access the article directly on the shop|
+|**genders**|gender of the article (MALE + FEMALE or null means unisex)|
+|**ageGroups**|the article has at least one ageGroup (BABY, CHILD, TEEN, ADULT)|
+|**image**|brings the first image of the article (detail or thumbnail)|
+|**images**|list of imeges of the article (detail or thumbnail)|
+|**categoryUrlKeys**|a collection with the URL key of each category related to the article|
 |averageRating|A number ranging from 0 to 5 with the average of the ratings provided by customer reviews over the article. If there are no reviews for the article, the rating will be 0 by default.|
 
 Some concepts related to articles must be explained in advance:
