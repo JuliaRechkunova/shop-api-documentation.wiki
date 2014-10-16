@@ -51,12 +51,11 @@ GET /brands
     "name": "Nike Vision",
     "logoUrl": null,
     "shopUrl": "https://www.zalando.co.uk/nike-vision"
-    "brandFamily": null
   }, {
     "key": "N12",
     "name": "Nike Performance",
     "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
-    "shopUrl": "https://www.zalando.co.uk/nike-performance"
+    "shopUrl": "https://www.zalando.co.uk/nike-performance",
     "brandFamily": {
       "key": "NIKE",
       "name": "Nike",
@@ -82,7 +81,7 @@ GET /brands/{key}
   "key": "N12",
   "name": "Nike Performance",
   "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
-  "shopUrl": "https://www.zalando.co.uk/nike-performance"
+  "shopUrl": "https://www.zalando.co.uk/nike-performance",
   "brandFamily": {
     "key": "NIKE",
     "name": "Nike",
