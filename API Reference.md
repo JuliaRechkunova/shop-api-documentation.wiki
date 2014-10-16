@@ -237,6 +237,8 @@ GET /filters/{name}
 ```
 GET /articles?{filters}
 ```
+User any number of filters from [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
+
 **Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
 
 **Response**
@@ -244,7 +246,6 @@ GET /articles?{filters}
 {
 }
 ```
-User any number of filters from [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
 
 ***
 ### Get article details
@@ -264,6 +265,9 @@ GET /articles/{sku}
 ```
 GET /facets?{filters}
 ```
+Same parameter as [`/articles`](#search-articles). No pagination.
+
+TODO: more description here!!
 **Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes)
 
 **Response**
@@ -271,6 +275,3 @@ GET /facets?{filters}
 {
 }
 ```
-Same parameter as [`/articles`](#search-articles). No pagination.
-
-TODO: more description here!!
