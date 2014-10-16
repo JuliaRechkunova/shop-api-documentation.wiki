@@ -1,23 +1,73 @@
-The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination and present detailed information about it. The [search](https://github.com/zalando/shop-api-documentation/wiki/Search) operation also returns information about articles but with less detail.
+* [Overview](#overview)
+* [API](#api)
+ * [Search articles](#search-articles)
+ * [Get article details](#get-article-details)
+* [Additional infos](#additional-infos)
+ * [sku](#sku)
+ * [color](#color)
+ * [size](#size)
+
+## Overview
+The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination and present [detailed](#get-article-details) information about it. The [search](#search-articles) operation also returns information about articles but with less detail.
 
 |key|description|
 |---|---|
 |**name**|human readable name of the article in the language (supplier name - article classification - specific color)|
-|[**sku**](https://github.com/zalando/shop-api-documentation/wiki/Articles#sku)|the SKU of the article|
+|[**sku**](#sku)|the SKU of the article|
 |[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
-|[**colorFamily**](https://github.com/zalando/shop-api-documentation/wiki/Articles#color)|generic color of the article, like 'gray'|
+|[**colorFamily**](#color)|generic color of the article, like 'gray'|
 |otherColors|a collection with the SKU of similar articles but in different colors|
 |**price**|current price of the article|
 |**priceOriginal**|original price of the article, without discounts|
-|[**sizes**](https://github.com/zalando/shop-api-documentation/wiki/Articles#size)|all available sizes of that article|
+|[**sizes**](#size)|all available sizes of that article|
 |**url**|the URL key to access the article directly on the shop|
 |**genders**|gender of the article (MALE + FEMALE or null means unisex)|
 |**ageGroups**|the article has at least one ageGroup (BABY, CHILD, TEEN, ADULT)|
 |**image**|brings the first image of the article (detail or thumbnail)|
 |**images**|list of imeges of the article (detail or thumbnail)|
 |**categoryUrlKeys**|a collection with the URL key of each category related to the article|
-|averageRating|A number ranging from 0 to 5 with the average of the ratings provided by customer reviews over the article. If there are no reviews for the article, the rating will be 0 by default.|
 
+## API
+[https://api.zalando.com/articles](https://api.zalando.com/articles)
+
+### Search articles
+```
+GET /articles?{filters}
+```
+Use any number and combination of [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
+
+**Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
+
+**Response**
+```javascript
+{
+}
+```
+
+If no articles are found the response status code is `200` and the body looks like this:
+```javascript
+{
+  "content" : [ ],
+  "totalElements" : 0,
+  "totalPages" : 0,
+  "page" : 1,
+  "size" : 0
+}
+```
+
+### Get article details
+```
+GET /articles/{sku}
+```
+**Example:** [`https://api.zalando.com/articles/N1241A0BM-A11`](https://api.zalando.com/articles/N1241A0BM-A11)
+
+**Response**
+```javascript
+{
+}
+```
+
+## Additional infos
 Some concepts related to articles must be explained in advance:
 
 ### sku
@@ -31,4 +81,3 @@ The Stock Keeping Unit (SKU) describes an article stored in one of our warehouse
 * every article has at least one size
 * size translations are available for EU, FR, UK, US, IT (different sizing systems)
 * e.g.: women shoes (EU: 39, FR: 39, UK: 5, US: 7.5, IT: 38), men shirts (EU: 41, FR:, UK: 16, US: L, IT: 50)
-
