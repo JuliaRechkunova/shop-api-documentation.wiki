@@ -6,6 +6,7 @@
   2. [Categories](#categories)
   3. [Filters](#filters)
   4. [Articles](#articles)
+  5. [Facets](#facets)
 
 # Overview
 This describes the resources that make up the official Zalando API.
@@ -255,3 +256,19 @@ GET /articles/{sku}
 {
 }
 ```
+<br><br>
+## Facets
+### Get all facets for a search
+```
+GET /facets?{filters}
+```
+**Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&category=womens-shoes)
+
+**Response**
+```javascript
+{
+}
+```
+Same parameter as [`/articles`](#search-articles). No pagination.
+
+TODO: more description here!!
