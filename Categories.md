@@ -8,9 +8,9 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 |key|description|
 |---|---|---|
 |**name**|human readable name of the category|
-|**urlKey**|the URL key of the category|
-|**parentUrlKey**|the urlKey of the parent category of this iteme|
-|**childUrlKeys**|urlKey of subcategories of the categor|
+|**key**|the key of the category|
+|**parentKey**|the key of the parent category of this item|
+|**childKeys**|keys of subcategories of the category|
 |**type**|categories with sports and premium assortment|
 |**outlet**|categories that contains articles from last seasons|
 |**hidden**|category is not shown online, all articles from that category are in the parent category|
