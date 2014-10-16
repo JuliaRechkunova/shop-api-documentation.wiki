@@ -199,6 +199,8 @@ There are different types of filter:
 |`range`|User for `price` filter. The filter value is expected to be in this format '[price from]-[price to]'. Currently only full integer prices are supported. Use `*` as a placeholder for open ended searches.|`price=10-30`<br>`price=*-100`<br>`price=25-*`|
 |`string`|User for `size` and `length` filter. Depending on the category and searched articles these filters can have different values.|`size=xxl`<br>`size=43`<br>`length=36`|
 
+If `multiValue` is `true` than this filter can be used more then once in a search request. 
+
 ***
 ### Get a single filter
 ```
@@ -235,14 +237,14 @@ GET /filters/{name}
 ```
 GET /articles?{filters}
 ```
-**Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&category=womens-shoes&page=1&pageSize=2)
+**Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
 
 **Response**
 ```javascript
 {
 }
 ```
-
+User the [`/filters`](#get-all-filters) to create the search query.
 
 ***
 ### Get article details
@@ -262,7 +264,7 @@ GET /articles/{sku}
 ```
 GET /facets?{filters}
 ```
-**Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&category=womens-shoes)
+**Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes)
 
 **Response**
 ```javascript
