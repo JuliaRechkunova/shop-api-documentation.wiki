@@ -247,6 +247,17 @@ Use any number and combination of [`/filters`](#get-all-filters) to create the s
 }
 ```
 
+If no articles are found the response status code is `200` and the body looks like this:
+```javascript
+{
+  "content" : [ ],
+  "totalElements" : 0,
+  "totalPages" : 0,
+  "page" : 1,
+  "size" : 0
+}
+```
+
 ***
 ### Get article details
 ```
