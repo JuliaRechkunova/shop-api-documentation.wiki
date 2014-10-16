@@ -134,7 +134,7 @@ There are different types of filter:
 |---|---|---|
 |`enum`|An `enum` filter will only accept the provided values from the `values` array list|`ageGroup=adult`|
 |`string`|A `string` filter will accept ... |`size=l`|
-|`reference`|A `reference` filter will accept ... |`brand=N12`|
+|`key`|A `key` filter will accept ... |`brand=N12`|
 |`range`|A `range` filter ...  |`price=10-30`
 
 
