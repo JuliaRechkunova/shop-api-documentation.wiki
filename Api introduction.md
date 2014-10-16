@@ -1,4 +1,4 @@
-# Welcome to the Zalando SE public API documentation!
+##  Welcome to the Zalando SE public API documentation!
 
 The Zalando SE public API was created to give a programmatic access to Zalando web shop and allow basic operations, such as searching for articles, categories, filters or brands being offered and accessing details about them.
 
@@ -6,8 +6,6 @@ The Zalando SE public API was created to give a programmatic access to Zalando w
 The API was designed to be a RESTful web service. This means that it uses standard HTTPS protocol to perform RPC function calls. The result of these calls would be some data encoded in JSON. For simple tests, one could call the API directly from a regular Web browser. As the API was designed to interact with another application and not with a human actor, it is important to have a clear definition of the expected requests and responses, so client code can reliably interact with the API.
 
 The aim of this manual is to define in detail what requests are expected by the API and the responses you can expect in return. 
-
-This is content-related documentation, you will find a technical documentation here: link to technical docu!!!!!!!
 
 ### Access the API
 
@@ -30,8 +28,10 @@ Zalando is a web retailer with presence in most in Europe. For each of country t
 
 * [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
+* [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
+
 * [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
 * [**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
 
-* [**Search**](https://github.com/zalando/shop-api-documentation/wiki/Search)
+* [**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
