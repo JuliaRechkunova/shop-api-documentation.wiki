@@ -3,12 +3,13 @@
   2. [Pagination](#pagination)
 2. [Resources](#resources)
   1. [Brands](#brands)
-  2. [Filters](#filters)
+  2. [Categories](#categories)
+  3. [Filters](#filters)
 
 # Overview
 This describes the resources that make up the official Zalando API.
 
-All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON. Blank fields are included as `null` instead of being omitted.
+All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON.
 
 ## Country and language selection
 
@@ -89,7 +90,64 @@ GET /brands/{key}
   }
 }
 ```
+<br><br>
+## Categories
 
+### Get all categories
+```
+GET /categories
+```
+**Example:** [`https://api.zalando.com/categories?page=1&pageSize=2`](https://api.zalando.com/categories?page=1&pageSize=2)
+
+**Response**
+```javascript
+{
+  "content": [
+  {
+    "key": "catalog",
+    "name": "Catalog",
+    "childKeys": ["all", "women", "men", "kids", "home"],
+    "type": "default",
+    "outlet": false,
+    "hidden": false,
+    "targetGroup": "ALL"
+  }, {
+    "key": "women",
+    "name": "Women",
+    "parentKey": "catalog",
+    "childKeys": ["womens-shoes", "womens-clothing", "sports-womens", "premium-womens"],
+    "type": "default",
+    "outlet": false,
+    "hidden": false,
+    "targetGroup": "WOMEN"
+  }],
+  "totalElements": 2263,
+  "totalPages": 1132,
+  "page": 1,
+  "size": 2
+}
+```
+***
+### Get a single category
+```
+GET /categories/{key}
+```
+**Example:** [`https://api.zalando.com/categories/women`](https://api.zalando.com/categories/women)
+
+**Response**
+```javascript
+{
+  "key": "women",
+  "name": "Women",
+  "parentKey": "catalog",
+  "childKeys": ["womens-shoes", "womens-clothing", "sports-womens", "premium-womens"],
+  "type": "default",
+  "outlet": false,
+  "hidden": false,
+  "targetGroup": "WOMEN"
+}
+```
+<br><br>
 ## Filters
 ### Get all filters
 ```
@@ -135,7 +193,6 @@ There are different types of filter:
 |`key`|Used for `brand`, `brandFamily` and `category` filter. The filter value is expected to be the key of a brand, brandFamily or category.|`brand=N12`<br>`brandFamily=nike`<br>`category=womens-shoes`|
 |`range`|User for `price` filter. The filter value is expected to be in this format '[price from]-[price to]'. Currently only full integer prices are supported. Use `*` as a placeholder for open ended searches.|`price=10-30`<br>`price=*-100`<br>`price=25-*`|
 |`string`|User for `size` and `length` filter. Depending on the category and searched articles these filters can have different values.|`size=xxl`<br>`size=43`<br>`length=36`|
-
 
 ***
 ### Get a single filter
