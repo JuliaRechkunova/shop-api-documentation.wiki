@@ -1,4 +1,4 @@
-We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefor we have a list of **suggestedFilter** per category. 
+We provide a set of different filter, but please note not all filters are useful for all articles or categories, therefore we provide here a list of general filter[general filter](https://github.com/zalando/shop-api-documentation/wiki/Filter#general-filter)  for all articles and [filter](https://github.com/zalando/shop-api-documentation/wiki/Filter#filter-for-specific-product-groups) which are more for specific article groups.
 
 ## general filter
 |key|description|value|
