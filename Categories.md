@@ -1,3 +1,10 @@
+* [Overview](#overview)
+* [API](#api)
+ * [Get all categories](#get-all-categories)
+ * [Get a single category](#get-a-single-category)
+
+
+## Overview
 Categories are the way articles are classified on the shop. The categories are organized in a tree structure where each category has another category as parent, except for the top level category.
    
 One thing to notice about categories is that articles can relate to several categories at the same time. A certain shoe, for example, may be related to "Women" and "Shoes" at the same time. Another fact about categories and articles is that if an article relates to a certain category, then it is automatically related to all parent categories as well. If the hierarchy is 'Catalog' -> 'Women' -> 'Women shoes', an article related to 'Women shoes' is also related to 'Women' and 'Catalog' by default. A direct result of this policy is that the top level category relates to all articles available.One thing to notice about categories is that articles can relate to several categories at the same time.
@@ -16,11 +23,66 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 |**hidden**|category is not shown online, all articles from that category are in the parent category|
 |**targetGroup**|identify WOMEN, MEN or KIDS categories|
 
-### API: [categories](https://api.zalando.com/categories)
+## API
+[https://api.zalando.com/categories](https://api.zalando.com/categories)
 
+### Get all categories
+```
+GET /categories
+```
+**Example:** [`https://api.zalando.com/categories?page=1&pageSize=2`](https://api.zalando.com/categories?page=1&pageSize=2)
 
+**Response**
+```javascript
+{
+  "content": [
+  {
+    "key": "catalog",
+    "name": "Catalog",
+    "childKeys": ["all", "women", "men", "kids", "home"],
+    "type": "default",
+    "outlet": false,
+    "hidden": false,
+    "targetGroup": "ALL"
+  }, {
+    "key": "women",
+    "name": "Women",
+    "parentKey": "catalog",
+    "childKeys": ["womens-shoes", "womens-clothing", "sports-womens", "premium-womens"],
+    "type": "default",
+    "outlet": false,
+    "hidden": false,
+    "targetGroup": "WOMEN"
+  }],
+  "totalElements": 2263,
+  "totalPages": 1132,
+  "page": 1,
+  "size": 2
+}
+```
+Categories are returned as a unordered flat list. It should be easy to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`.
 
+***
+### Get a single category
+```
+GET /categories/{key}
+```
+**Example:** [`https://api.zalando.com/categories/women`](https://api.zalando.com/categories/women)
 
-
+**Response**
+```javascript
+{
+  "key": "women",
+  "name": "Women",
+  "parentKey": "catalog",
+  "childKeys": ["womens-shoes", "womens-clothing", "sports-womens", "premium-womens"],
+  "type": "default",
+  "outlet": false,
+  "hidden": false,
+  "targetGroup": "WOMEN"
+}
+```
+Its not possible nor necessary to get a child category by creating a key chain with all its parent keys in the get url.
+<br><br>
 
 
