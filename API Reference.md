@@ -47,18 +47,18 @@ GET /brands
 {
   "content": [
   {
-    "code": "NV3",
+    "key": "NV3",
     "name": "Nike Vision",
     "logoUrl": null,
     "shopUrl": "https://www.zalando.co.uk/nike-vision"
     "brandFamily": null
   }, {
-    "code": "N12",
+    "key": "N12",
     "name": "Nike Performance",
     "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
     "shopUrl": "https://www.zalando.co.uk/nike-performance"
     "brandFamily": {
-      "code": "NIKE",
+      "key": "NIKE",
       "name": "Nike",
       "shopUrl": "https://www.zalando.co.uk/nike"
     }
@@ -72,19 +72,19 @@ GET /brands
 ***
 ### Get a single brand
 ```
-GET /brands/{code}
+GET /brands/{key}
 ```
 **Example:** [`https://api.zalando.com/brands/N12`](https://api.zalando.com/brands/N12)
 
 **Response**
 ```javascript
 {
-  "code": "N12",
+  "key": "N12",
   "name": "Nike Performance",
   "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
   "shopUrl": "https://www.zalando.co.uk/nike-performance"
   "brandFamily": {
-    "code": "NIKE",
+    "key": "NIKE",
     "name": "Nike",
     "shopUrl": "https://www.zalando.co.uk/nike"
   }
@@ -123,7 +123,7 @@ GET /filters
   }, {
     "name": "brand",
     "multiValue": true,
-    "type": "string",
+    "type": "key",
     "values": []
   }
 ]
