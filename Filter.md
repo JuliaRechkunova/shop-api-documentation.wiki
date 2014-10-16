@@ -37,15 +37,6 @@ We provide a set of different filter, but please note not all filters are useful
 |**den**|Denier is used as the measure of density of weave in tights|den15, den20, den40, ...|
 
 
-### size
-* every article has at least one size
-* size translations are available for EU, FR, UK, US, IT (different sizing systems)
-* e.g.: women shoes (EU: 39, FR: 39, UK: 5, US: 7.5, IT: 38), men shirts (EU: 41, FR:, UK: 16, US: L, IT: 50)
-
-### color
-* we map the article color to one of our 18 color families, which you can filter
-* black, brown, beige, grey, white, blue, petrol, turquoise, green, olive, yellow, orange, red, pink, purple, gold, silver, mulitcolored
-
 ### upperMaterial
 * we map the article materials to upperMaterial families, which you can filter
 
