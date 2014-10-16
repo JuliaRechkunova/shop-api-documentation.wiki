@@ -127,6 +127,8 @@ GET /categories
   "size": 2
 }
 ```
+Categories are returned as a unordered flat list. It should be easy for the client to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`.
+
 ***
 ### Get a single category
 ```
@@ -147,6 +149,7 @@ GET /categories/{key}
   "targetGroup": "WOMEN"
 }
 ```
+Its not possible nor necessary to get a child category by creating a key chain in the url.
 <br><br>
 ## Filters
 ### Get all filters
