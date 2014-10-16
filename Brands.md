@@ -1,7 +1,16 @@
+* [Overview](#overview)   
+* [Brands](#brands)   
+* [Brandfamilies](#brandfamilies)   
+* [Examples](#examples)   
+* [API](#api)   
+ * [Get all brands](#get-all-brands)   
+ * [Get a single brand](#get-a-single-brand)   
+
+## Overview
 We sell a huge number of different brands, e.g. adidas, Nike, converse,...   
 We provide a list of active brands per [language](https://github.com/zalando/shop-api-documentation/wiki/Language) with following informations. Please note for legal reasons we have not all brand data in each country.
 
-### Brands
+## Brands
 Each [article](https://github.com/zalando/shop-api-documentation/wiki/Articles) has one brand and a brand can have a brandfamily.   
 
 This operation brings a list of all available brands, the following information will be presented:
@@ -14,7 +23,7 @@ This operation brings a list of all available brands, the following information 
 |**brandFamily**|if present it will show the assigned brandFamily name|
 |**shopUrl**|the part of the URL used in the Web shop to present the articles of the brand|
 
-### Brandfamilies
+## Brandfamilies
 A brandFamily can have a different name than all assigned brands or the same name with one assigned brand.
 
 |value|description|
@@ -23,11 +32,73 @@ A brandFamily can have a different name than all assigned brands or the same nam
 |**name**|the human readable name of the brandFamily|
 |**shopUrl**|the part of the URL used in the Web shop to present the articles of the brandFamily|
 
-### examples 
+## Examples 
 
 |**brandFamily**|**assigned brands**|
 |---|---|
 |adidas|adidas originals, adidas performance, adidas golf, adidas by StellaMcCartney, adidas SLVR|
 |Tiger of Sweden|Tiger of Sweden, Tiger of Sweden Jeans|
 
-### API: [brands](https://api.zalando.com/brands) 
+## API
+[https://api.zalando.com/brands](https://api.zalando.com/brands) 
+
+### Get all brands
+```
+GET /brands
+```
+**Parameters**
+
+|Name|Type| Description|
+|---|---|---|
+|name|string|Filters brands by its name or brandFamily name containing the given string (ignoring case)|
+
+**Example:** [`https://api.zalando.com/brands?name=nike&page=1&pageSize=2`](https://api.zalando.com/brands?name=nike&page=1&pageSize=2)
+
+**Response**
+```javascript
+{
+  "content": [
+  {
+    "key": "NV3",
+    "name": "Nike Vision",
+    "logoUrl": null,
+    "shopUrl": "https://www.zalando.co.uk/nike-vision"
+  }, {
+    "key": "N12",
+    "name": "Nike Performance",
+    "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
+    "shopUrl": "https://www.zalando.co.uk/nike-performance",
+    "brandFamily": {
+      "key": "NIKE",
+      "name": "Nike",
+      "shopUrl": "https://www.zalando.co.uk/nike"
+    }
+  }],
+  "totalElements": 6,
+  "totalPages": 3,
+  "page": 1,
+  "size": 2
+}
+```
+
+### Get a single brand
+```
+GET /brands/{key}
+```
+**Example:** [`https://api.zalando.com/brands/N12`](https://api.zalando.com/brands/N12)
+
+**Response**
+```javascript
+{
+  "key": "N12",
+  "name": "Nike Performance",
+  "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
+  "shopUrl": "https://www.zalando.co.uk/nike-performance",
+  "brandFamily": {
+    "key": "NIKE",
+    "name": "Nike",
+    "shopUrl": "https://www.zalando.co.uk/nike"
+  }
+}
+```
+<br><br>
