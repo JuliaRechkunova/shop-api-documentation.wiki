@@ -42,6 +42,51 @@ Use any number and combination of [`/filters`](https://github.com/zalando/shop-a
 **Response**
 ```javascript
 {
+  "content" : [ {
+    "sku" : "NI111A03O-A00",
+    "name" : "SON OF FORCE - Trainers - white",
+    "color" : "White",
+    "sizes" : [ "7", "5.5", "8.5", "3", "2.5", "4", "5", "7.5", "8", "4.5", "6.5", "6", "3.5" ],
+    "image" : {
+      "detail" : "https://i3.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg",
+      "thumbnail" : "https://i3.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg"
+    },
+    "price" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    },
+    "brand" : "Nike Sportswear"
+  }, {
+    "sku" : "N1241A096-A11",
+    "name" : "ZOOM STRUCTURE+ 17 - Stabilty running shoes - white",
+    "color" : "White",
+    "sizes" : [ "5.5", "4.5", "6", "6.5", "5", "7", "8.5", "7.5", "8", "3.5", "4" ],
+    "image" : {
+      "detail" : "https://i2.ztat.net/detail_hd/N1/24/1A/09/6A/11/N1241A096-A11@5.jpg",
+      "thumbnail" : "https://i2.ztat.net/thumb_hd/N1/24/1A/09/6A/11/N1241A096-A11@5.jpg"
+    },
+    "price" : {
+      "currency" : "GBP",
+      "value" : 65.00,
+      "formatted" : "£65.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 95.00,
+      "formatted" : "£95.00"
+    },
+    "brand" : "Nike Performance"
+  } ],
+  "totalElements" : 95,
+  "totalPages" : 48,
+  "page" : 1,
+  "size" : 2
 }
 ```
 
