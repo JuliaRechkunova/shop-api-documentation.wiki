@@ -19,7 +19,7 @@ The purpose of this operation is to peek one single article on a given [language
 |otherColors|a collection with the SKU of similar articles but in different colors|
 |**price**|current price of the article|
 |**priceOriginal**|original price of the article, without discounts|
-attributes
+|**attributes**|
 |[**sizes**](#size)|all available sizes of that article|
 |**url**|the URL key to access the article directly on the shop|
 |**genders**|gender of the article (MALE + FEMALE or null means unisex)|
