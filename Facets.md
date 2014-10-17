@@ -19,6 +19,46 @@ Use any number and combination of [`/filters`](https://github.com/zalando/shop-a
 
 **Response**
 ```javascript
-[
-]
+[ {
+  "filter" : "category",
+  "facets" : [ {
+    "key" : "childrens-sports-shoes",
+    "displayName" : "Sports Shoes",
+    "count" : 2080
+  }, {
+    "key" : "childrens-outdoor-shoes",
+    "displayName" : "Outdoor Shoes",
+    "count" : 273
+  }, {
+    "key" : "kids-shoes-sandals-flip-flops",
+    "displayName" : "Sandals & Flip Flops",
+    "count" : 1365
+} ]
+}, {
+  "filter" : "gender",
+  "facets" : [ {
+    "key" : "female",
+    "displayName" : "female",
+    "count" : 190247
+  }, {
+    "key" : "male",
+    "displayName" : "male",
+    "count" : 117211
+  } ]
+}, {
+  "filter" : "season",
+  "facets" : [ {
+    "key" : "allSeason",
+    "displayName" : "allSeason",
+    "count" : 17844
+  }, {
+    "key" : "summer",
+    "displayName" : "summer",
+    "count" : 155667
+  }, {
+    "key" : "winter",
+    "displayName" : "winter",
+    "count" : 116763
+  } ]
+}]
 ```
