@@ -105,11 +105,121 @@ If no articles are found the response status code is `200` and the body looks li
 ```
 GET /articles/{sku}
 ```
-**Example:** [`https://api.zalando.com/articles/N1241A0BM-A11`](https://api.zalando.com/articles/N1241A0BM-A11)
+**Example:** [`https://api.zalando.com/articles/N1241A0BM-A11`](https://api.zalando.com/articles/NI111A03O-A00)
 
 **Response**
 ```javascript
+
 {
+  "name" : "SON OF FORCE - Trainers - white",
+  "sku" : "NI111A03O-A00",
+  "shopUrl" : "http://www.zalando.co.uk/nike-sportswear-son-of-force-trainers-white-ni111a03o-a00.html",
+  "color" : "White",
+  "price" : {
+    "currency" : "GBP",
+    "value" : 50.00,
+    "formatted" : "£50.00"
+  },
+  "originalPrice" : {
+    "currency" : "GBP",
+    "value" : 50.00,
+    "formatted" : "£50.00"
+  },
+  "genders" : [ "FEMALE" ],
+  "ageGroups" : [ "ADULT" ],
+  "brand" : {
+    "key" : "NI1",
+    "name" : "Nike Sportswear",
+    "logoUrl" : "https://i1.ztat.net/brand/nike-sportswear.jpg",
+    "brandFamily" : {
+      "key" : "NIKE",
+      "name" : "Nike",
+      "shopUrl" : "https://www.zalando.co.uk/nike"
+    },
+    "shopUrl" : "https://www.zalando.co.uk/nike-sportswear"
+  },
+  "categoryKeys" : [ "catalog", "women", "womens-shoes", "womens-shoes-trainers", "low-top-trainers", "all", "shoes" ],
+  "attributes" : [ {
+    "name" : "cover sole",
+    "values" : [ "textile" ]
+  }, {
+    "name" : "internal material",
+    "values" : [ "textile" ]
+  }, {
+    "name" : "Heel type",
+    "values" : [ "flat" ]
+  }, {
+    "name" : "shoe fastener",
+    "values" : [ "Laces" ]
+  }, {
+    "name" : "shoe toecap",
+    "values" : [ "Round toe" ]
+  }, {
+    "name" : "sole",
+    "values" : [ "synthetics" ]
+  }, {
+    "name" : "upper material",
+    "values" : [ "leather and imitation leather" ]
+  } ],
+  "sizes" : [ {
+    "size" : "7",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    }
+  }, {
+    "size" : "5.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    }
+  }, {
+    "size" : "8.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 50.00,
+      "formatted" : "£50.00"
+    }
+  } ],
+  "images" : [ {
+    "detail" : "https://i3.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg",
+    "thumbnail" : "https://i3.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg"
+  }, {
+    "detail" : "https://i2.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@6.jpg",
+    "thumbnail" : "https://i2.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@6.jpg"
+  }, {
+    "detail" : "https://i1.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@5.jpg",
+    "thumbnail" : "https://i1.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@5.jpg"
+  }, {
+    "detail" : "https://i2.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@4.jpg",
+    "thumbnail" : "https://i2.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@4.jpg"
+  }, {
+    "detail" : "https://i3.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@3.jpg",
+    "thumbnail" : "https://i3.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@3.jpg"
+  }, {
+    "detail" : "https://i6.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@2.jpg",
+    "thumbnail" : "https://i6.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@2.jpg"
+  }, {
+    "detail" : "https://i5.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@1.jpg",
+    "thumbnail" : "https://i5.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@1.jpg"
+  } ]
 }
 ```
 
