@@ -19,6 +19,7 @@ The purpose of this operation is to peek one single article on a given [language
 |otherColors|a collection with the SKU of similar articles but in different colors|
 |**price**|current price of the article|
 |**priceOriginal**|original price of the article, without discounts|
+attributes
 |[**sizes**](#size)|all available sizes of that article|
 |**url**|the URL key to access the article directly on the shop|
 |**genders**|gender of the article (MALE + FEMALE or null means unisex)|
@@ -72,6 +73,11 @@ Some concepts related to articles must be explained in advance:
 
 ### sku
 The Stock Keeping Unit (SKU) describes an article stored in one of our warehouses. Within our systems we use it to distinctly identify an article. A SKU is alphanumerical.
+
+### attributes
+The Attributes describe the article. The Article details operation brings those extra attributes, even though they can't be used on the Search operation.
+
+
 
 ### color
 * we map the specific article color to one of our 18 color families, which you can filter
