@@ -33,7 +33,7 @@ Use any number and combination of [`/filters`](https://github.com/zalando/shop-a
     "key" : "kids-shoes-sandals-flip-flops",
     "displayName" : "Sandals & Flip Flops",
     "count" : 1365
-} ]
+  } ]
 }, {
   "filter" : "gender",
   "facets" : [ {
@@ -60,5 +60,5 @@ Use any number and combination of [`/filters`](https://github.com/zalando/shop-a
     "displayName" : "winter",
     "count" : 116763
   } ]
-}]
+} ]
 ```
