@@ -34,7 +34,7 @@ The purpose of this operation is to peek one single article on a given [language
 ```
 GET /articles?{filters}
 ```
-Use any number and combination of [`/filters`](#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
+Use any number and combination of [`/filters`](https://api.zalando.com/Filters#get-all-filters) to create the search query. The `pageSize` for article searches is limited to `200`.
 
 **Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
 
