@@ -1,4 +1,4 @@
-Requests that return multiple items (except [`/filters`](#get-all-filters) and [`/facets`](#get-all-facets-for-a-search)) will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
+Requests that return multiple items (except [`/filters`](https://github.com/zalando/shop-api-documentation/wiki/Filter/#get-all-filters) and [`/facets`](https://github.com/zalando/shop-api-documentation/wiki/Facets/#get-all-facets-for-a-search)) will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
 
 **Response**
 ```javascript
