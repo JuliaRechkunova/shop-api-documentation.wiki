@@ -13,7 +13,7 @@
 ```
 GET /facets?{filters}
 ```
-Use any number and combination of [`/filters`](https://github.com/zalando/shop-api-documentation/wiki/Filter/#get-all-filters) to create the search query (like for [`/articles`](https://github.com/zalando/shop-api-documentation/wiki/Article/#search-articles) search). Facets don't support pagination.
+Use any number and combination of [`/filters`](https://github.com/zalando/shop-api-documentation/wiki/Filter/#get-all-filters) to create the search query (like for [`/articles`](https://github.com/zalando/shop-api-documentation/wiki/Articles/#search-articles) search). Facets don't support pagination.
 
 **Example:** [`https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes`](https://api.zalando.com/facets?brandFamily=nike&color=white&color=red&category=womens-shoes)
 
