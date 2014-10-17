@@ -25,7 +25,7 @@ We provide a set of different filter, but please note not all filters are useful
 |**sale**|articles can have a reduced price|sale, nonSale|
 |**gender**|every article has a gender male + female or null means unisex|male, female|
 |**ageGroup**|every article has at least one ageGroup|babies, kids, teen, adult|
-|[**upperMaterial**](#upperMaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
+|[**upperMaterial**](#uppermaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
 ## Specific filter
 These filters are not for all products available (see description). 
