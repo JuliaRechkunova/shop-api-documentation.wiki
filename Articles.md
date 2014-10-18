@@ -1,6 +1,7 @@
 * [Overview](#overview)
 * [API](#api)
  * [Search articles](#search-articles)
+ * [Fulltext search](#fulltext-search)
  * [Get article details](#get-article-details)
 * [Additional infos](#additional-infos)
  * [sku](#sku)
@@ -99,6 +100,37 @@ If no articles are found the response status code is `200` and the body looks li
   "page" : 1,
   "size" : 0
 }
+```
+
+### Fulltext search
+```
+GET /articles/?fullText={search}
+```
+**Example:** [`https://api.zalando.com/articles/?fullText=blue shoe`](https://api.zalando.com/articles/?fullText=blue%20shoe)
+
+**Response**
+```javascript
+{
+  "sku": "AD112A0EZ-503",
+  "name": "DRAGON - Trainers - blue",
+  "color": "Blue",
+  "sizes": ["6.5","7","7.5","8","8.5","9","9.5","10","10.5","11","11.5","12","12.5","13"],
+  "image": {
+   "detail": "https://secure-i5.ztat.net/detail_hd/AD/11/2A/0E/Z5/03/AD112A0EZ-503@1.1.jpg",
+   "thumbnail": "https://secure-i5.ztat.net/thumb_hd/AD/11/2A/0E/Z5/03/AD112A0EZ-503@1.1.jpg"
+  },
+  "price": {
+   "currency": "GBP",
+   "value": 55,
+   "formatted": "£55.00"
+  },
+  "originalPrice": {
+   "currency": "GBP",
+   "value": 55,
+   "formatted": "£55.00"
+  },
+  "brand": "adidas Originals"
+},
 ```
 
 ### Get article details
