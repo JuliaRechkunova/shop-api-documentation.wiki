@@ -2,9 +2,8 @@
 * [API](#api)
  * [Get all facets for a search](#get-all-facets-for-a-search)
 
-
 ## Overview
-
+With facets you can select articles by using filter.
 
 ## API
 [https://api.zalando.com/facets](https://api.zalando.com/facets)
