@@ -30,6 +30,17 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 ```
 GET /categories
 ```
+
+**Parameters**
+
+|Name|Type| Description|
+|---|---|---|
+|name|string|Filters categories by its name containing the given string (ignoring case)|
+|type|string|Filters categories by its type containing the given string (ignoring case)|
+|outlet|boolean|Filters outlet categories|
+|hidden|boolean|Filters hidden categories|
+|targetGroup|enum|Filters categories matching the given tragetGroup (all, women, men, kids)|
+
 **Example:** [`https://api.zalando.com/categories?page=1&pageSize=2`](https://api.zalando.com/categories?page=1&pageSize=2)
 
 **Response**
