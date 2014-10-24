@@ -41,7 +41,7 @@ GET /categories
 |hidden|boolean|Filters hidden categories|
 |targetGroup|enum|Filters categories matching the given tragetGroup (all, women, men, kids)|
 
-**Example:** [`https://api.zalando.com/categories?page=1&pageSize=2`](https://api.zalando.com/categories?name=shoes&type=sports&outlet=true&hidden=false&targetGroup=kids&page=1&pageSize=20)
+**Example:** [`https://api.zalando.com/categories?name=shoes&type=sports&outlet=true&hidden=false&targetGroup=kids&page=1&pageSize=20`](https://api.zalando.com/categories?name=shoes&type=sports&outlet=true&hidden=false&targetGroup=kids&page=1&pageSize=20)
 
 **Response**
 ```javascript
