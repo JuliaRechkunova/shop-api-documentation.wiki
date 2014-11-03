@@ -136,9 +136,8 @@ GET /articles?fullText={search}
 
 ### Sorting
 ```
-GET /articles?
-sort={sorting}
-``` 
+GET /articles?sort={sorting}
+```
 
 |sorting|description|
 |---|---|
