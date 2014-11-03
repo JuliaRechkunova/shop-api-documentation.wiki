@@ -2,6 +2,7 @@
 * [API](#api)
  * [Search articles](#search-articles)
  * [Fulltext search](#fulltext-search)
+ * [Sorting](#sorting)
  * [Get article details](#get-article-details)
 * [Additional infos](#additional-infos)
  * [sku](#sku)
@@ -104,7 +105,7 @@ If no articles are found the response status code is `200` and the body looks li
 
 ### Fulltext search
 ```
-GET /articles/?fullText={search}
+GET /articles?fullText={search}
 ```
 **Example:** [`https://api.zalando.com/articles/?fullText=blue shoe`](https://api.zalando.com/articles/?fullText=blue%20shoe)
 
@@ -132,6 +133,20 @@ GET /articles/?fullText={search}
   "brand": "adidas Originals"
 },
 ```
+
+### Sorting
+```
+GET /articles?
+sort={sorting}
+``` 
+
+|sorting|description|
+|---|---|
+|popularity|sort by popularity (default)|
+|activationDate|sort articles by their activation date|
+|priceDesc|expensive articles comes first|
+|priceAsc|cheaper articles comes first|
+|sale|articles on sale comes first|
 
 ### Get article details
 ```
