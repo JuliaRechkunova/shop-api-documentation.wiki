@@ -158,117 +158,293 @@ GET /articles/{sku}
 
 **Response**
 ```javascript
-
 {
-  "name" : "SON OF FORCE - Trainers - white",
-  "sku" : "NI111A03O-A00",
-  "shopUrl" : "http://www.zalando.co.uk/nike-sportswear-son-of-force-trainers-white-ni111a03o-a00.html",
+  "id" : "N1241A0BM-A11",
+  "modelId" : "N1241A0BM",
+  "name" : "WMN NIKE DUAL FUSION RUN 3 MSL - Cushioned running shoes - white/hyper turquoise/action red",
+  "shopUrl" : "http://www.zalando.co.uk/nike-performance-dual-fusion-run-3-msl-cushioned-running-shoes-white-n1241a0bm-a11.html",
   "color" : "White",
-  "price" : {
-    "currency" : "GBP",
-    "value" : 50.00,
-    "formatted" : "£50.00"
-  },
-  "originalPrice" : {
-    "currency" : "GBP",
-    "value" : 50.00,
-    "formatted" : "£50.00"
-  },
+  "available" : true,
+  "season" : "WINTER",
+  "seasonYear" : "2014",
+  "activationDate" : "2014-10-15T13:18:43+02:00",
   "genders" : [ "FEMALE" ],
   "ageGroups" : [ "ADULT" ],
   "brand" : {
-    "key" : "NI1",
-    "name" : "Nike Sportswear",
-    "logoUrl" : "https://i1.ztat.net/brand/nike-sportswear.jpg",
+    "key" : "N12",
+    "name" : "Nike Performance",
+    "logoUrl" : "https://secure-i1.ztat.net/brand/nike-performance.jpg",
     "brandFamily" : {
       "key" : "NIKE",
       "name" : "Nike",
       "shopUrl" : "https://www.zalando.co.uk/nike"
     },
-    "shopUrl" : "https://www.zalando.co.uk/nike-sportswear"
+    "shopUrl" : "https://www.zalando.co.uk/nike-performance"
   },
-  "categoryKeys" : [ "catalog", "women", "womens-shoes", "womens-shoes-trainers", "low-top-trainers", "all", "shoes" ],
+  "categoryKeys" : [ "catalog", "women", "womens-shoes", "sports-womens", "womens-sports-shoes", "womens-running-shoes", "womens-cushioned-running-shoes", "all", "shoes", "sports", "womens-shoes-sports-shoes" ],
   "attributes" : [ {
-    "name" : "cover sole",
-    "values" : [ "textile" ]
-  }, {
     "name" : "internal material",
     "values" : [ "textile" ]
   }, {
-    "name" : "Heel type",
-    "values" : [ "flat" ]
+    "name" : "Fabric",
+    "values" : [ "Mesh" ]
   }, {
-    "name" : "shoe fastener",
-    "values" : [ "Laces" ]
+    "name" : "correct fit",
+    "values" : [ "sizes run small" ]
   }, {
-    "name" : "shoe toecap",
-    "values" : [ "Round toe" ]
+    "name" : "Qualities",
+    "values" : [ "breathable" ]
   }, {
-    "name" : "sole",
-    "values" : [ "synthetics" ]
+    "name" : "Insoles",
+    "values" : [ "removable", "contoured", "padded" ]
+  }, {
+    "name" : "Outsole",
+    "values" : [ "abrasive resistant" ]
+  }, {
+    "name" : "Sport",
+    "values" : [ "Running" ]
   }, {
     "name" : "upper material",
-    "values" : [ "leather and imitation leather" ]
+    "values" : [ "textile/synthetics" ]
   } ],
-  "sizes" : [ {
-    "size" : "7",
-    "price" : {
-      "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
-    },
-    "originalPrice" : {
-      "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
-    }
-  }, {
-    "size" : "5.5",
-    "price" : {
-      "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
-    },
-    "originalPrice" : {
-      "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
-    }
-  }, {
+  "units" : [ {
+    "id" : "N1241A0BM-A110110000",
     "size" : "8.5",
     "price" : {
       "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
+      "value" : 70.00,
+      "formatted" : "£70.00"
     },
     "originalPrice" : {
       "currency" : "GBP",
-      "value" : 50.00,
-      "formatted" : "£50.00"
-    }
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110075000",
+    "size" : "5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110085000",
+    "size" : "6",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110100000",
+    "size" : "7.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110095000",
+    "size" : "7",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110090000",
+    "size" : "6.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110080000",
+    "size" : "5.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110065000",
+    "size" : "4",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110070000",
+    "size" : "4.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110105000",
+    "size" : "8",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
+  }, {
+    "id" : "N1241A0BM-A110060000",
+    "size" : "3.5",
+    "price" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "originalPrice" : {
+      "currency" : "GBP",
+      "value" : 70.00,
+      "formatted" : "£70.00"
+    },
+    "available" : true
   } ],
-  "images" : [ {
-    "detail" : "https://i3.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg",
-    "thumbnail" : "https://i3.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@7.jpg"
-  }, {
-    "detail" : "https://i2.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@6.jpg",
-    "thumbnail" : "https://i2.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@6.jpg"
-  }, {
-    "detail" : "https://i1.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@5.jpg",
-    "thumbnail" : "https://i1.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@5.jpg"
-  }, {
-    "detail" : "https://i2.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@4.jpg",
-    "thumbnail" : "https://i2.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@4.jpg"
-  }, {
-    "detail" : "https://i3.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@3.jpg",
-    "thumbnail" : "https://i3.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@3.jpg"
-  }, {
-    "detail" : "https://i6.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@2.jpg",
-    "thumbnail" : "https://i6.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@2.jpg"
-  }, {
-    "detail" : "https://i5.ztat.net/detail_hd/NI/11/1A/03/OA/00/NI111A03O-A00@1.jpg",
-    "thumbnail" : "https://i5.ztat.net/thumb_hd/NI/11/1A/03/OA/00/NI111A03O-A00@1.jpg"
-  } ]
+  "media" : {
+    "images" : [ {
+      "orderNumber" : 101,
+      "type" : "UNSPECIFIED",
+      "thumbnailHdUrl" : "https://secure-i5.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "smallUrl" : "https://secure-i5.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "smallHdUrl" : "https://secure-i5.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "mediumUrl" : "https://secure-i5.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "mediumHdUrl" : "https://secure-i5.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "largeUrl" : "https://secure-i5.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg",
+      "largeHdUrl" : "https://secure-i5.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@108.jpg"
+    }, {
+      "orderNumber" : 102,
+      "type" : "UNSPECIFIED",
+      "thumbnailHdUrl" : "https://secure-i6.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "smallUrl" : "https://secure-i6.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "smallHdUrl" : "https://secure-i6.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "mediumUrl" : "https://secure-i6.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "mediumHdUrl" : "https://secure-i6.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "largeUrl" : "https://secure-i6.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg",
+      "largeHdUrl" : "https://secure-i6.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@109.jpg"
+    }, {
+      "orderNumber" : 1,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i2.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "smallUrl" : "https://secure-i2.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "smallHdUrl" : "https://secure-i2.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "mediumUrl" : "https://secure-i2.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "mediumHdUrl" : "https://secure-i2.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "largeUrl" : "https://secure-i2.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg",
+      "largeHdUrl" : "https://secure-i2.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@9.jpg"
+    }, {
+      "orderNumber" : 2,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i3.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "smallUrl" : "https://secure-i3.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "smallHdUrl" : "https://secure-i3.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "mediumUrl" : "https://secure-i3.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "mediumHdUrl" : "https://secure-i3.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "largeUrl" : "https://secure-i3.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg",
+      "largeHdUrl" : "https://secure-i3.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@8.jpg"
+    }, {
+      "orderNumber" : 3,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i3.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "smallUrl" : "https://secure-i3.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "smallHdUrl" : "https://secure-i3.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "mediumUrl" : "https://secure-i3.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "mediumHdUrl" : "https://secure-i3.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "largeUrl" : "https://secure-i3.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg",
+      "largeHdUrl" : "https://secure-i3.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@11.jpg"
+    }, {
+      "orderNumber" : 4,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i2.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "smallUrl" : "https://secure-i2.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "smallHdUrl" : "https://secure-i2.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "mediumUrl" : "https://secure-i2.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "mediumHdUrl" : "https://secure-i2.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "largeUrl" : "https://secure-i2.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg",
+      "largeHdUrl" : "https://secure-i2.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@10.jpg"
+    }, {
+      "orderNumber" : 5,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i2.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "smallUrl" : "https://secure-i2.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "smallHdUrl" : "https://secure-i2.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "mediumUrl" : "https://secure-i2.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "mediumHdUrl" : "https://secure-i2.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "largeUrl" : "https://secure-i2.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg",
+      "largeHdUrl" : "https://secure-i2.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@12.jpg"
+    }, {
+      "orderNumber" : 6,
+      "type" : "NON_MODEL",
+      "thumbnailHdUrl" : "https://secure-i6.ztat.net/thumb_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "smallUrl" : "https://secure-i6.ztat.net/catalog/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "smallHdUrl" : "https://secure-i6.ztat.net/catalog_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "mediumUrl" : "https://secure-i6.ztat.net/detail/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "mediumHdUrl" : "https://secure-i6.ztat.net/detail_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "largeUrl" : "https://secure-i6.ztat.net/large/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg",
+      "largeHdUrl" : "https://secure-i6.ztat.net/large_hd/N1/24/1A/0B/MA/11/N1241A0BM-A11@7.jpg"
+    } ]
+  }
 }
 ```
 
