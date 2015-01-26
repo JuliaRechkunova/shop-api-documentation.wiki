@@ -15,20 +15,23 @@ The purpose of this operation is to peek one single article on a given [language
 |key|description|
 |---|---|
 |**name**|human readable name of the article in the language (supplier name - article classification - specific color)|
-|[**sku**](#sku)|the SKU of the article|
-|[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
-|[**colorFamily**](#color)|generic color of the article, like 'gray'|
-|otherColors|a collection with the SKU of similar articles but in different colors|
-|**price**|current price of the article|
-|**priceOriginal**|original price of the article, without discounts|
-|**attributes**|
-|[**sizes**](#size)|all available sizes of that article|
-|**url**|the URL key to access the article directly on the shop|
+|[**id**](#id)|the id represents the SKU (Stock Keeping Unit)|
+|**modelId**|family of the article (without color information)|
+|**name**|short description of the article:supplier name - product info - color|
+|**shopUrl**|the URL key to access the article directly on the shop|
+|[**color**](#color)|color of the article; can be the supplier color or if not availabe a generic color description|
+|**available**|true: article is available; false: article is out of stock|
+|**season**|season of the article|
+|**seasonYear**|first selling year|
+|**activationDate**|time stemp with first activation date in shop|
 |**genders**|gender of the article (MALE + FEMALE or null means unisex)|
 |**ageGroups**|the article has at least one ageGroup (BABY, CHILD, TEEN, ADULT)|
-|**image**|brings the first image of the article (detail or thumbnail)|
-|**images**|list of imeges of the article (detail or thumbnail)|
-|**categoryUrlKeys**|a collection with the URL key of each category related to the article|
+|[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
+|[**categoryKeys**](https://github.com/zalando/shop-api-documentation/wiki/Categories)|a collection with the URL key of each category related to the article|
+|**attributes**|detailed description of the article|
+|**units**|all available sizes of that article with: unit id, size, price info and availability|
+|**media**|image materialof that article|
+
 
 ## API
 [https://api.zalando.com/articles](https://api.zalando.com/articles)
