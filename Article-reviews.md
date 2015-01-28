@@ -7,11 +7,16 @@
 
 
 ## Overview
+A User which is logged in can rate an article with a personal text, with stars and/or the size fit of the article. Users who write a review can specify whether they would recommend this article.
+Users can rate each review as helpful.
 
-
-
+We provide an article review summary, where all single reviews are combined in a star rating and a fit survey. 
 
 ## API
+### Article reviews
+
+
+### Article reviews summary
 
 
 ## Additional infos
