@@ -15,8 +15,58 @@ We provide an article review summary, where all single reviews are combined in a
 ## API
 ### Article reviews
 
+[https://api.zalando.com/article-reviews](https://api.zalando.com/article-reviews)
+
+This operation gives all reviews for all articles with these information:
+
+|key|description|
+|---|---|
+|reviewId|unique id of the review|
+|articleId||
+|articleModelId||
+|customerCity|user can enter a city|
+|customerNickname|user can enter a nickname|
+|language|language of the review|
+|title|headline of the review written by the user|
+|description|personal text written by the user|
+|created|timestemp|
+|rating|star rating from 1 to 5, the rating will be 0 by default|
+|recommend|users who write a review can specify whether they would recommend this article|
+|helpfulCount|users can rate each review as helpful|
+|unhelpfulCount|users can rate each review as unhelpful|
+|fitsurvey|user can rate the fit of the article|
+
+**Search for article review**
+
+A specific review with reviewId: [https://api.zalando.com/article-reviews/{reviewId}](https://api.zalando.com/article-reviews/{reviewId}) 
+
+or 
+
+All reviews of an article with articleId: [https://api.zalando.com/articles/{articleId}/reviews](https://api.zalando.com/articles/{articleId}/reviews) 
 
 ### Article reviews summary
+[https://api.zalando.com/article-reviews-summaries](https://api.zalando.com/article-reviews-summaries)
+
+This operation gives a summary of reviews per articleModelId for all articles with these information:
+
+|key|description|
+|---|---|
+|articleModelId||
+|averageStarRating|average of star rating from 1 to 5, the rating will be 0 by default|
+|numberOfUserReviews|number of reviews for the articleModel|
+|numberOfUserRecommendations|number of user who would recommend this article|
+|numberOfUserPositiveRecommendations|number of users who rate the review as helpful|
+|starRatingDistribution|overview of star rating: number of 1,2,3,4,or 5 stars|
+|averagefitsurvey||
+
+
+**Search for article review summary**
+
+A summary of all reviews of an article with articleModelId [https://api.zalando.com/article-reviews-summaries/{articleModelId}](https://api.zalando.com/article-reviews-summaries/{articleModelId})
+
+or
+
+A summary of all reviews of an article with articleId: [https://api.zalando.com/articles/{articleId}/reviews-summary](https://api.zalando.com/articles/{articleId}/reviews-summary)
 
 
 ## Additional infos
@@ -39,4 +89,3 @@ HIPS_OR_REAR
 CUP_SIZE
 CHEST_GIRTH
 COLLAR_SIZE
-
