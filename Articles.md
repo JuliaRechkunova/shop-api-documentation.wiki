@@ -12,6 +12,17 @@
 ## Overview
 The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination and present [detailed](#get-article-information) information about it. The [search](#search-articles) operation also returns information about articles but with less detail.
 
+[https://api.zalando.com/articles](https://api.zalando.com/articles)  
+[https://api.zalando.com/articles/{articleId}](https://api.zalando.com/articles/{articleId})  
+[https://api.zalando.com/articles/{articleId}/media](https://api.zalando.com/articles/{articleId}/media)  
+[https://api.zalando.com/articles/{articleId}/units](https://api.zalando.com/articles/{articleId}/units)  
+[https://api.zalando.com/articles/{articleId}/units/{unitId}](https://api.zalando.com/articles/{articleId}/units/{unitId})  
+
+For more informations to reviews go to [article reviews](https://github.com/zalando/shop-api-documentation/wiki/Article-reviews)  
+[https://api.zalando.com/articles/{articleId}/reviews](https://api.zalando.com/articles/{articleId}/reviews)  
+[https://api.zalando.com/articles/{articleId}/reviews-summary](https://api.zalando.com/articles/{articleId}/reviews-summary)  
+
+
 |key|description|
 |---|---|
 |**name**|human readable name of the article in the language (supplier name - article classification - specific color)|
@@ -34,7 +45,7 @@ The purpose of this operation is to peek one single article on a given [language
 
 
 ## API
-[https://api.zalando.com/articles](https://api.zalando.com/articles)
+
 
 ### Search articles
 ```
