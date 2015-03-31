@@ -34,7 +34,7 @@ This operation gives all reviews for all articles with these information:
 |recommend|users who write a review can specify whether they would recommend this article|
 |helpfulCount|users can rate each review as helpful|
 |unhelpfulCount|users can rate each review as unhelpful|
-|fitsurvey|user can rate the fit of the article|
+|fitsurvey|user can rate the fit of the article from 1 to 5, 3 = true to size|
 
 **Search for article review**
 
@@ -57,7 +57,7 @@ This operation gives a summary of reviews per articleModelId for all articles wi
 |numberOfUserRecommendations|number of user who would recommend this article|
 |numberOfUserPositiveRecommendations|number of users who rate the review as helpful|
 |starRatingDistribution|overview of star rating: number of 1,2,3,4,or 5 stars|
-|averagefitsurvey||
+|averagefitsurvey|average of fitsurvey rating from 1 to 5, 3 = true to size|
 
 
 **Search for article review summary**
@@ -73,19 +73,22 @@ A summary of all reviews of an article with articleId: [https://api.zalando.com/
 
 
 ### Size rating
-Depending on the article there are different size ftting ratings possible:
+Depending on the article there are different size fitting ratings possible from 1 to 5: 
+1-2 = too small, short, narrow, ... depending article on size rating
+3 = true to size
+4-5 = too big, long, wide, ... depending on article size rating
 
 articleReview.articleSizeRatings
-
-OVERALL
-CHEST
-SLEEVES
-SHOULDERS
-LENGTH
-LEG_FIT
-SHOE_WIDTH
-BOOTLEG_WIDTH
-HIPS_OR_REAR
-CUP_SIZE
-CHEST_GIRTH
-COLLAR_SIZE
+|---|---|
+|OVERALL|small - big|
+|CHEST|narrow - wide|
+|SLEEVES|short - long|
+|SHOULDERS|narrow - wide|
+|LENGTH|short - long|
+|LEG_FIT|narrow - wide|
+|SHOE_WIDTH|narrow - wide|
+|BOOTLEG_WIDTH| |
+|HIPS_OR_REAR|narrow - wide|
+|CUP_SIZE|small - big|
+|CHEST_GIRTH|small - wide|
+|COLLAR_SIZE| |
