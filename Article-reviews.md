@@ -79,6 +79,8 @@ Depending on the article there are different size fitting ratings possible from 
 4-5 = too big, long, wide, ... depending on article size rating
 
 articleReview.articleSizeRatings
+
+|size rating|translations 1 - 5|
 |---|---|
 |OVERALL|small - big|
 |CHEST|narrow - wide|
