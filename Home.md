@@ -6,10 +6,10 @@
 
 [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
+[**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
+
 [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
 
 [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
-
-[**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
 
 [**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
