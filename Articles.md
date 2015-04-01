@@ -14,7 +14,7 @@
  * [color](#color)
 
 ## Overview
-The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination and present [detailed](#get-article-information) information about it. The [search](#search-articles) operation also returns information about articles but with less detail.
+The purpose of this operation is to peek one single article on a given [language-country](https://github.com/zalando/shop-api-documentation/wiki/Domain) combination and present [detailed](#get-article-information) information about it. The [search](#search-articles) operation also returns information about articles but with less detail.
 
 [https://api.zalando.com/articles](https://api.zalando.com/articles)  
 [https://api.zalando.com/articles/{articleId}](https://api.zalando.com/articles/{articleId})  
