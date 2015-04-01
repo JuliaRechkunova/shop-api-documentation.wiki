@@ -11,7 +11,7 @@ The aim of this manual is to define in detail what requests are expected by the 
 
 ### Access the API
 
-The API is tied to a Zalando shop. Zalando shops are grouped by country, and the particular country is significant to the delivery address you wish to ship to, and the content is localized for that country. For example, if you are using Zalando UK shop (http://www.zalando.co.uk) the language is in English and the articles visible are deliverable to the UK. You can change the [language/country] (https://github.com/zalando/shop-api-documentation/wiki/Language), but currently it is not possible to change the language independent of the country.
+The API is tied to a Zalando shop. Zalando shops are grouped by country, and the particular country is significant to the delivery address you wish to ship to, and the content is localized for that country. For example, if you are using Zalando UK shop (http://www.zalando.co.uk) the language is in English and the articles visible are deliverable to the UK. You can change the [language/country] (https://github.com/zalando/shop-api-documentation/wiki/Domain), but currently it is not possible to change the language independent of the country.
 
 The API is accessible with a URL like:
 https://api.zalando.com/{operation}
@@ -20,7 +20,7 @@ The current API supports only the GET method.
 
 When explaining the syntax and operations provided by the API we won't write the full URL, as in the last example. Instead, we will specify only the part from /{operation}. All operations are supported by all the shops.
 
-Zalando is a web retailer with presence in most countries in Europe. For each of the country there is a distinct shop which has its [language-country](https://github.com/zalando/shop-api-documentation/wiki/Language) combination, catalog of [articles](https://github.com/zalando/shop-api-documentation/wiki/Articles) deliverable to and localized for that country.
+Zalando is a web retailer with presence in most countries in Europe. For each of the country there is a distinct shop which has its [language-country](https://github.com/zalando/shop-api-documentation/wiki/Domain) combination, catalog of [articles](https://github.com/zalando/shop-api-documentation/wiki/Articles) deliverable to and localized for that country.
 
 ### Demo API 
 [https://github.com/zalando/shop-api-demo/](https://github.com/zalando/shop-api-demo/)
@@ -35,13 +35,11 @@ Zalando is a web retailer with presence in most countries in Europe. For each of
 
 * [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
-* [**Domains**](https://github.com/zalando/shop-api-documentation/wiki/Domains)
+* [**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
 
 * [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
 
 * [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
-
-* [**Language**](https://github.com/zalando/shop-api-documentation/wiki/Language)
 
 * [**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
 
