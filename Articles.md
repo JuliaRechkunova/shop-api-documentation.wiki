@@ -1,6 +1,7 @@
 * [Overview](#overview)
 * [API](#api)
  * [Get article information](#get-article-information)
+ * [Batch mode for articles](#batch-mode-for-articles)
  * [Search articles](#search-articles)
  * [Fulltext search for articles](#fulltext-search-for-articles)
  * [Sorting articles](#sorting-articles)
@@ -48,7 +49,7 @@ This operation gives all articles with detailed information:
 |[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
 |[**categoryKeys**](https://github.com/zalando/shop-api-documentation/wiki/Categories)|a collection with the URL key of each category related to the article|
 |[**attributes**](#attributes)|detailed description of the article|
-|[**units**](#units)|all available sizes of that article with: unit id, [size](#units), price info and availability|
+|[**units**](#units)|all available sizes of that article with: unit id, [size](#size), price info and availability|
 |[**media**](#media)|image material of that article|
 
 
@@ -118,6 +119,12 @@ GET /articles/{articleId}
 ...
 
 ```
+
+### Batch mode for articles 
+```
+GET /articles/{articleId},{articleId},{articleId},...
+```
+Get article information via list of articleId comma separated
 
 
 
@@ -257,18 +264,50 @@ The article id is the Stock Keeping Unit (SKU) which describes an article stored
 ### attributes
 The Attributes describe the article. The Article details operation brings those extra attributes, even though they can't be used on the Search operation.
 
-### units
+### units 
+[https://api.zalando.com/articles/{articleId}/units](https://api.zalando.com/articles/{articleId}/units)  
+[https://api.zalando.com/articles/{articleId}/units/{unitId}](https://api.zalando.com/articles/{articleId}/units/{unitId})  
 
+all available sizes of that article with: unit id, [size](#size), price info and availability
+
+|key|description|
+|---|---|
+|id|id of the article unit|
+|[size](#size)|size of the article unit, only one per unit|
+|price|current price, can be less than originalPrice if on sale|
+|originalPrice|retail price|
+|availible|true: article unit is available; false: article unit is out of stock|
 
 ### media
+[https://api.zalando.com/articles/{articleId}/media](https://api.zalando.com/articles/{articleId}/media)  
 
+image material of an article
+
+|key|description|
+|---|---|
+|orderNumber|suggested order of all images to an article|
+|type|we provide different image types|
+|thumbnailHdUrl|Url of that image:|
+|smallUrl|Url of that image: 135x?px|
+|smallHdUrl|Url of that image: 270x?px|
+|mediumUrl|Url of that image: 300x400px|
+|mediumHdUrl|Url of that image: 600x600px|
+|largeUrl|Url of that image: 1100x1100px|
+|largeHdUrl|Url of that image:1650x1100px|
+
+image type  
+* MODEL: with model  
+* NON_MODEL: without model  
+* PREMIUM: with apparel model high end  
+* STYLE: model with entire outfit; one style image per article only  
+* MANUFACTURER: image material from manufacturer  
+* UNSPECIFIED: unknown  
 
 ### size
 * every article has at least one size
-* size translations are available for EU, FR, UK, US, IT (different sizing systems)
+* size translations are available for EU, FR, UK, US, IT (different sizing systems) depending on the [locale](https://github.com/zalando/shop-api-documentation/wiki/Language) 
 * e.g.: women shoes (EU: 39, FR: 39, UK: 5, US: 7.5, IT: 38), men shirts (EU: 41, FR:, UK: 16, US: L, IT: 50)
 
 ### color
-
 * we map the specific article color to one of our 18 color families, which you can filter
 * black, brown, beige, grey, white, blue, petrol, turquoise, green, olive, yellow, orange, red, pink, purple, gold, silver, mulitcolored
