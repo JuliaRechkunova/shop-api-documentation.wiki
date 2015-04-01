@@ -13,3 +13,5 @@
 [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
 [**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
+
+[**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
