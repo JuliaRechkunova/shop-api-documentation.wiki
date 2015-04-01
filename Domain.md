@@ -1,9 +1,11 @@
-You can choose a language-country combination (locale), en-GB is the default combination.
+You can choose a  domain (language-country combination), en-GB is the default combination.
 
-Which locale will depend on a content type negotiation. The API will look at the 'Accept' header on the HTTPS request.   
+Which locale (language-country combination) will depend on a content type negotiation. The API will look at the 'Accept' header on the HTTPS request.   
 **Accept-Language: de-DE**
 
 For legal reasons we have not all [article](https://github.com/zalando/shop-api-documentation/wiki/Articles) or [brand](https://github.com/zalando/shop-api-documentation/wiki/Brands) data in each language.     
+
+[https://api.zalando.com/domains](https://api.zalando.com/domains)
 
 |LOCALE|URL|SIZE CHART|CURRENCY|VAT|
 |---|---|---|---|---|
@@ -23,6 +25,5 @@ For legal reasons we have not all [article](https://github.com/zalando/shop-api-
 |**no-NO**|www.zalando.no|EU|NOK|25%| 
 |**pl-PL**|www.zalando.pl|EU|EUR|23%|
 |**sv-SE**|www.zalando.se|EU|SEK|25%|
-
 
 
