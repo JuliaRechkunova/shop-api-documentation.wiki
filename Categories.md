@@ -56,6 +56,7 @@ GET /categories
     "outlet": false,
     "hidden": false,
     "targetGroup": "ALL"
+    "suggestedFilters" : [ "category", "brand", "brandfamily", "color", "price", "sale", "activationDate" ]
   }, {
     "key": "women",
     "name": "Women",
@@ -65,6 +66,7 @@ GET /categories
     "outlet": false,
     "hidden": false,
     "targetGroup": "WOMEN"
+    "suggestedFilters" : [ "category", "brand", "brandfamily", "color", "price", "sale", "upperMaterial", "season", "activationDate" ]
   }],
   "totalElements": 2263,
   "totalPages": 1132,
@@ -96,4 +98,3 @@ GET /categories/{key}
 ```
 Its not possible nor necessary to get a child category by creating a key chain with all its parent keys in the get url.
 <br><br>
-
