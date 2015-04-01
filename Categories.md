@@ -22,6 +22,7 @@ We provide a list of categories per [language](https://github.com/zalando/shop-a
 |**outlet**|categories that contains articles from last seasons|
 |**hidden**|category is not shown online, all articles from that category are in the parent category|
 |**targetGroup**|identify WOMEN, MEN or KIDS categories|
+|**suggestedFilters**|list of suggested [filters](https://github.com/zalando/shop-api-documentation/wiki/Filter) for each category|
 
 ## API
 [https://api.zalando.com/categories](https://api.zalando.com/categories)
@@ -95,5 +96,4 @@ GET /categories/{key}
 ```
 Its not possible nor necessary to get a child category by creating a key chain with all its parent keys in the get url.
 <br><br>
-
 
