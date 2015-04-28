@@ -2,45 +2,136 @@
 
 The Zalando SE public API was created to give a programmatic access to Zalando web shop and allow basic operations, such as searching for [articles](https://github.com/zalando/shop-api-documentation/wiki/Articles), [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories), [filters](https://github.com/zalando/shop-api-documentation/wiki/Filter) or [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands) being offered and accessing details about them.
 
-### API
-[api.zalando.com](https://api.zalando.com/)
-
-The API was designed to be a RESTful web service. This means that it uses standard HTTPS protocol to perform RPC function calls. The result of these calls would be some data encoded in JSON. For simple tests, one could call the API directly from a regular Web browser. As the API was designed to interact with another application and not with a human actor, it is important to have a clear definition of the expected requests and responses, so client code can reliably interact with the API.
-
 The aim of this manual is to define in detail what requests are expected by the API and the responses you can expect in return. 
 
-### Access the API
+### API
 
-The API is tied to a Zalando shop. Zalando shops are grouped by country, and the particular country is significant to the delivery address you wish to ship to, and the content is localized for that country. For example, if you are using Zalando UK shop (http://www.zalando.co.uk) the language is in English and the articles visible are deliverable to the UK. You can change the [language/country] (https://github.com/zalando/shop-api-documentation/wiki/Domain), but currently it is not possible to change the language independent of the country.
+[api.zalando.com](https://api.zalando.com/)
 
-The API is accessible with a URL like:
-https://api.zalando.com/{operation}
+All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON.
+All timestamps are returned in ISO 8601 format: `yyyy-MM-ddTHH:mm:ssZ`
 
-The current API supports only the GET method.
+Demo WebApp: [see it in action](http://zalando.github.io/shop-api-demo/)
 
-When explaining the syntax and operations provided by the API we won't write the full URL, as in the last example. Instead, we will specify only the part from /{operation}. All operations are supported by all the shops.
+[Demo source on GitHub](https://github.com/zalando/shop-api-demo/)
 
-Zalando is a web retailer with presence in most countries in Europe. For each of the country there is a distinct shop which has its [language-country](https://github.com/zalando/shop-api-documentation/wiki/Domain) combination, catalog of [articles](https://github.com/zalando/shop-api-documentation/wiki/Articles) deliverable to and localized for that country.
+### Schema
 
-### Demo API 
-[https://github.com/zalando/shop-api-demo/](https://github.com/zalando/shop-api-demo/)
+The API has a machine-readable [JSON schema](http://json-schema.org/) that describes what resources are available via the API and how they are represented.
+You can access the schema using cURL:
 
-### Operations
+```javascript
+$ curl 'https://api.zalando.com/schema/api.schema.json'
+```
 
-* [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
+There is also a browser friendly html page generated from that schema: [API Endpoint Reference](https://api.zalando.com/docs/index.html)
 
-* [**Article reviews**](https://github.com/zalando/shop-api-documentation/wiki/Article-reviews)
-  
-* [**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
+### Choosing the right shop
 
-* [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
+The API is tied to a Zalando shop. Zalando shops are grouped by country, and the particular country is significant to the delivery address you wish to ship to, and the content is localized for that country. For example, if you are using Zalando UK shop (http://www.zalando.co.uk) the language is in English and the articles visible are deliverable to the UK. You can change the language/country, but currently it is not possible to change the language independent of the country.
 
-* [**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
+All operations are supported by all the shops.
 
-* [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
+The API uses the `Accept-Language` header to decide which shop data are requested. The [Domains](https://github.com/zalando/shop-api-documentation/wiki/Domain) resource lists all supported combinations. If the header is not found or the value does not match any combination the UK shop `en-GB` will be used.
 
-* [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
+requesting articles for germany:
+```javascript
+$ curl -H 'Accept-Language: de-DE' 'https://api.zalando.com/articles'
+```
 
-* [**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
+requesting articles for france:
+```javascript
+$ curl -H 'Accept-Language: fr-FR' 'https://api.zalando.com/articles'
+```
 
-* [**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
+### Authentication
+
+The current API only offers read-only data without any customer relation and therefore does not have any authentication.
+Never the less clients are requested to specify a `x-client-name` header to facilitate tracking and debugging.
+
+```javascript
+$ curl -H 'x-client-name: my-cool-app' 'https://api.zalando.com/articles'
+```
+
+### Compression
+
+It is recommended to use content encoding gzip whenever possible by sending the `Accept-Encoding: gzip` header to reduce the size of transfered data and increase speed. Currently transfer encoding gzip is not supported.
+
+### Caching
+
+All responses include an `ETag` (or Entity Tag) header, identifying the specific version of a returned resource. You may use this value to check for changes to a resource by repeating the request and passing the `ETag` value in the `If-None-Match` header. If the resource has not changed, a `304 Not Modified` status will be returned with an empty body. If the resource has changed, the request will proceed normally.
+
+### Pagination
+
+Requests that return multiple items (except [`Filters`](https://github.com/zalando/shop-api-documentation/wiki/Filter/#get-all-filters) and [`Facets`](https://github.com/zalando/shop-api-documentation/wiki/Facets/#get-all-facets-for-a-search)) will be paginated to 20 items by default. You can specify further pages with the `page` parameter and set a custom page size with the `pageSize` parameter. Note that page numbering is 1-based and that omitting the `page` parameter will return the first page.
+
+```javascript
+$ curl 'https://api.zalando.com/articles?page=5&pageSize=25'
+
+{
+  "content": [...],          // item objects of the requested resource
+  "totalElements": 250,   // total number of found items
+  "totalPages": 10,       // number of pages for the given pageSize
+  "page": 5,              // current page number
+  "size": 25              // number of items on the current page
+}
+```
+
+### Errors
+
+Failing responses will have an appropriate http status and a JSON body containing more details about a particular error.
+The error message will always have the fields `status` and `message`. In case of validation errors it will also have a list of error objects:
+
+**resource not found**
+```javascript
+$ curl 'https://api.zalando.com/articles/NA823E00N-Q21'
+
+{
+  "status" : 404,
+  "message" : "article not found"
+}
+```
+
+**filter is not valid**
+```javascript
+$ curl 'https://api.zalando.com/articles?foo=blue'
+
+{
+  "status" : 400,
+  "message" : "validation errors",
+  "errors" : [ {
+    "name" : "foo",
+    "invalidValues" : [],
+    "invalidName" : true
+  } ]
+}
+```
+
+**filter value is not valid**
+```javascript
+$ curl 'https://api.zalando.com/articles?color=foo'
+
+{
+  "status" : 400,
+  "message" : "validation errors",
+  "errors" : [ {
+    "name" : "color",
+    "invalidValues" : [ "foo" ],
+    "invalidName" : false
+  } ]
+}
+```
+
+**page or pageSize parameter is wrong**
+```javascript
+$ curl 'https://api.zalando.com/articles?page=-1'
+
+{
+  "status" : 400,
+  "message" : "validation errors",
+  "errors" : [ {
+    "key" : "page",
+    "value" : "must be greater than or equal to 1"
+  } ]
+}
+```
