@@ -8,8 +8,7 @@ The aim of this manual is to define in detail what requests are expected by the 
 
 [api.zalando.com](https://api.zalando.com/)
 
-All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON.
-All timestamps are returned in ISO 8601 format: `yyyy-MM-ddTHH:mm:ssZ`
+All API access is over HTTPS, and accessed from the `api.zalando.com` domain. All data is sent and received as JSON. Timestamps are returned in ISO 8601 format:<br/>`yyyy-MM-ddTHH:mm:ssZ`
 
 Demo WebApp: [see it in action](http://zalando.github.io/shop-api-demo/)
 
