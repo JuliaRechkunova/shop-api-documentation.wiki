@@ -22,8 +22,8 @@ This operation gives all reviews for all articles with these information:
 |key|description|
 |---|---|
 |reviewId|unique id of the review|
-|articleId||
-|articleModelId||
+|articleId|id of the reviewed article|
+|articleModelId|id of the article model, referencing the same articles with just different colors|
 |customerCity|user can enter a city|
 |customerNickname|user can enter a nickname|
 |language|language of the review|
@@ -36,13 +36,38 @@ This operation gives all reviews for all articles with these information:
 |unhelpfulCount|users can rate each review as unhelpful|
 |fitsurvey|user can rate the fit of the article from 1 to 5, 3 = true to size|
 
+**optional request parameter**
+
+|request parameter|description|
+|---|---|
+|reviewId|can be added multiple times|
+|articleId|can be added multiple times|
+|articleModelId|can be added multiple times|
+|minStarRating|number between 1 and 5|
+|maxStarRating|number between 1 and 5|
+|page|1-based|
+|pageSize|max=200; default=20|
+|sort|one of: `newest`, `best`, `worst`, `most_helpful`; default=`newest`|
+
 **Search for article review**
 
-A specific review with reviewId: [https://api.zalando.com/article-reviews/{reviewId}](https://api.zalando.com/article-reviews/{reviewId}) 
+Get a single, specific review with reviewId:
 
-or 
+1. [https://api.zalando.com/article-reviews?reviewId={reviewId}](https://api.zalando.com/article-reviews?reviewId={reviewId}) 
+2. [https://api.zalando.com/article-reviews/{reviewId}](https://api.zalando.com/article-reviews/{reviewId}) 
 
-All reviews of an article with articleId: [https://api.zalando.com/articles/{articleId}/reviews](https://api.zalando.com/articles/{articleId}/reviews) 
+If the review is found, the first will return `200 Ok` with a page object with no elements and the second will return `404 Not Found`.
+
+Get all reviews of one article with articleId:
+
+1. [https://api.zalando.com/article-reviews?articleId={articleId}](https://api.zalando.com/article-reviews?articleId={articleId}) 
+2. [https://api.zalando.com/articles/{articleId}/reviews](https://api.zalando.com/articles/{articleId}/reviews) 
+
+If the article is not found, the first will return `200 Ok` with a page object with no elements and the second will return `404 Not Found`.
+
+The Zalando web shop shows the reviews on the product details page not only for the articleId but for the articleModelId. 
+The API will return only reviews for the specific articleId if requested this way: `https://api.zalando.com/articles/{articleId}/reviews`.
+Use the `https://api.zalando.com/article-reviews?articleModelId={articleModelId}` if the same result as in the web shop is desired.
 
 ### Article reviews summary
 [https://api.zalando.com/article-reviews-summaries](https://api.zalando.com/article-reviews-summaries)
@@ -59,15 +84,23 @@ This operation gives a summary of reviews per articleModelId for all articles wi
 |starRatingDistribution|overview of star rating: number of 1,2,3,4,or 5 stars|
 |averagefitsurvey|average of fitsurvey rating from 1 to 5, 3 = true to size|
 
+**optional request parameter**
+
+|request parameter|description|
+|---|---|
+|articleModelId|can be added multiple times|
+|page|1-based|
+|pageSize|max=200; default=20|
 
 **Search for article review summary**
 
-A summary of all reviews of an article with articleModelId [https://api.zalando.com/article-reviews-summaries/{articleModelId}](https://api.zalando.com/article-reviews-summaries/{articleModelId})
+Get the review summary for an articleModelId:
 
-or
+1. [https://api.zalando.com/article-reviews-summaries?articleModelId={articleModelId}](https://api.zalando.com/article-reviews-summaries?articleModelId={articleModelId})
+2. [https://api.zalando.com/article-reviews-summaries/{articleModelId}](https://api.zalando.com/article-reviews-summaries/{articleModelId})
+3. [https://api.zalando.com/articles/{articleId}/reviews-summary](https://api.zalando.com/articles/{articleId}/reviews-summary)
 
-A summary of all reviews of an article with articleId: [https://api.zalando.com/articles/{articleId}/reviews-summary](https://api.zalando.com/articles/{articleId}/reviews-summary)
-
+Even though the last url seams to request the review summary only for the specific articleId, the response will be a summary for all reviews from all articles belonging to the same article model.
 
 ## Additional infos
 
