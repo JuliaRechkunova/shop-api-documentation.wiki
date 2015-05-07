@@ -49,6 +49,7 @@ This operation gives all articles with detailed information:
 |[**brand**](https://github.com/zalando/shop-api-documentation/wiki/Brands)|the brand to which the article belongs|
 |[**categoryKeys**](https://github.com/zalando/shop-api-documentation/wiki/Categories)|a collection with the URL key of each category related to the article|
 |[**attributes**](#attributes)|detailed description of the article|
+|**additionalInfos**|list of strings with additional descriptions of the article|
 |[**units**](#units)|all available sizes of that article with: unit id, [size](#size), price info and availability|
 |[**media**](#media)|image material of that article|
 
@@ -72,6 +73,7 @@ GET /articles/{articleId}
   "season" : "SUMMER",
   "seasonYear" : "2015",
   "activationDate" : "2015-04-30T16:52:52+02:00",
+  "additionalInfos" : [ ]
   "genders" : [ "FEMALE" ],
   "ageGroups" : [ "ADULT" ],
   "brand" : {
