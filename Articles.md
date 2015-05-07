@@ -73,7 +73,7 @@ GET /articles/{articleId}
   "season" : "SUMMER",
   "seasonYear" : "2015",
   "activationDate" : "2015-04-30T16:52:52+02:00",
-  "additionalInfos" : [ ]
+  "additionalInfos" : [ ],
   "genders" : [ "FEMALE" ],
   "ageGroups" : [ "ADULT" ],
   "brand" : {
