@@ -140,6 +140,8 @@ Use any number and combination of [`Filters`](https://github.com/zalando/shop-ap
 
 **Example:** [`https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2`](https://api.zalando.com/articles?brandFamily=nike&color=white&color=red&category=womens-shoes&page=1&pageSize=2)
 
+Hint: The example link may not work for all country/language combinations. It was tested for `en-GB`
+
 **Response**
 ```javascript
 {
