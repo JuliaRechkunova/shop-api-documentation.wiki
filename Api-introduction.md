@@ -54,7 +54,39 @@ $ curl -H 'x-client-name: my-cool-app' 'https://api.zalando.com/articles'
 
 ### Compression
 
-It is recommended to use content encoding gzip whenever possible by sending the `Accept-Encoding: gzip` header to reduce the size of transfered data and increase speed. Currently transfer encoding gzip is not supported.
+It is recommended to always request compressed responses to reduce the size of transfered data and increase speed. Both Content-Encoding and Transfer-Encoding are supported.
+
+To request content encoded data set the `Accept-Encoding: gzip` header in the request. Depending on the size of the content the response will contain the `Content-Encoding: gzip` header and the content will be compressed.
+
+```javascript
+$ curl -H 'Accept-Encoding: gzip' 'https://api.zalando.com'
+
+> GET / HTTP/1.1
+> User-Agent: curl/7.30.0
+> Accept-Encoding: gzip
+
+< HTTP/1.1 200 OK
+< Content-Encoding: gzip
+< Content-Type: application/json;charset=UTF-8
+
+[compressed binary data]
+```
+
+Some clients (like `curl`) support transparent compression on the transfer encoding level. To use this set the `TE: gzip` header in the request. The response will contain the `Transfer-Encoding: gzip` header and the size of the downloaded data is similar to the size when using Content-Encoding, but the content can directly be used without manual decompression.
+
+```javascript
+$ curl -H 'TE: gzip' 'https://api.zalando.com'
+
+> GET / HTTP/1.1
+> User-Agent: curl/7.30.0
+> TE: gzip
+
+< HTTP/1.1 200 OK
+< Transfer-Encoding: gzip
+< Content-Type: application/json;charset=UTF-8
+
+{ ... }   // json data
+```
 
 ### Caching
 
