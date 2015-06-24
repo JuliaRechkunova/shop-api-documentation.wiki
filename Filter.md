@@ -14,8 +14,8 @@ We provide a set of different filter, but please note not all filters are useful
 ## General filter
 |key|description|value|
 |---|---|---|
-|**articleId**|every article has a id||
-|**articleModelId**|every article has a model id||
+|**articleId**|filter for article by its id||
+|**articleModelId**|filter for articles of the same model||
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |**brandfamily**|a brand can have a brandFamily|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
