@@ -46,7 +46,7 @@ $ curl -H 'Accept-Language: fr-FR' 'https://api.zalando.com/articles'
 ### Authentication
 
 The current API only offers read-only data without any customer relation and therefore does not have any authentication.
-Never the less clients are requested to specify a `x-client-name` header to facilitate tracking and debugging.
+Nevertheless clients are requested to specify a `x-client-name` header to facilitate tracking and debugging.
 
 ```javascript
 $ curl -H 'x-client-name: my-cool-app' 'https://api.zalando.com/articles'
