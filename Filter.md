@@ -14,6 +14,8 @@ We provide a set of different filter, but please note not all filters are useful
 ## General filter
 |key|description|value|
 |---|---|---|
+|**articleId**|every article has a id||
+|**articleModelId**|every article has a model id||
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |**brandfamily**|a brand can have a brandFamily|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
@@ -62,7 +64,7 @@ GET /filters
   {
     "name": "ageGroup",
     "multiValue": true,
-    "type": "enum",
+    "type": "ENUM",
     "values": [
       {
         "key": "babies",
@@ -81,7 +83,7 @@ GET /filters
   }, {
     "name": "brand",
     "multiValue": true,
-    "type": "key",
+    "type": "KEY",
     "values": []
   }
 ]
@@ -90,10 +92,11 @@ There are different types of filter:
 
 |Type|Description|Example|
 |---|---|---|
-|`enum`|An `enum` filter will only accept values from the provided `values` list.|`ageGroup=adult`|
-|`key`|Used for `brand`, `brandFamily` and `category` filter. The filter value is expected to be the key of a brand, brandFamily or category.|`brand=N12`<br>`brandFamily=nike`<br>`category=womens-shoes`|
-|`range`|User for `price` filter. The filter value is expected to be in this format '[price from]-[price to]'. Currently only full integer prices are supported. Use `*` as a placeholder for open-ended searches.|`price=10-30`<br>`price=*-100`<br>`price=25-*`|
-|`string`|User for `size` and `length` filter. Depending on the category and searched articles these filters can have different values.|`size=xxl`<br>`size=43`<br>`length=36`|
+|`ENUM`|An `enum` filter will only accept values from the provided `values` list.|`ageGroup=adult`|
+|`SKU`|Used for `articleId` and `articleModelId` filter.|`articleId=L3716F007-A11`<br>`articleModelId=L3716F007`|
+|`KEY`|Used for `brand`, `brandFamily` and `category` filter. The filter value is expected to be the key of a brand, brandFamily or category.|`brand=N12`<br>`brandFamily=nike`<br>`category=womens-shoes`|
+|`RANGE`|User for `price` filter. The filter value is expected to be in this format '[price from]-[price to]'. Currently only full integer prices are supported. Use `*` as a placeholder for open-ended searches.|`price=10-30`<br>`price=*-100`<br>`price=25-*`|
+|`STRING`|User for `size` and `length` filter. Depending on the category and searched articles these filters can have different values.|`size=xxl`<br>`size=43`<br>`length=36`|
 
 This filter can be used more then once in a search request if `multiValue` is `true`.
 
