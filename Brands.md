@@ -51,7 +51,10 @@ GET /brands
 
 |Name|Type| Description|
 |---|---|---|
-|name|string|Filters brands by its name or brandFamily name containing the given string (ignoring case)|
+|name|string|Filters brands by their name containing the given string (ignoring case)|
+|key|string|Filters brands by their key (ignoring case)|
+|brandFamilyName|string|Filters brands by name of their brand family containing the given string (ignoring case)|
+|brandFamilyKey|string|Filters brands by key of their brand family (ignoring case)|
 
 **Example:** [`https://api.zalando.com/brands?name=nike&page=1&pageSize=2`](https://api.zalando.com/brands?name=nike&page=1&pageSize=2)
 
