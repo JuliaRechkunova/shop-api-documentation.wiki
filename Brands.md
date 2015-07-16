@@ -20,6 +20,7 @@ This operation brings a list of all available brands, the following information 
 |**code**|a code that uniquely identifies the brand|
 |**name**|the human readable name of the brand|
 |**logoUrl**|if present it will be a complete URL pointing to a picture of the brand logo|
+|**logoLargeUrl**|if present it will be a complete URL pointing to a large picture of the brand logo|
 |**brandFamily**|if present it will show the assigned brandFamily name|
 |**shopUrl**|the part of the URL used in the Web shop to present the articles of the brand|
 
