@@ -65,12 +65,12 @@ GET /brands
   {
     "key": "NV3",
     "name": "Nike Vision",
-    "logoUrl": null,
     "shopUrl": "https://www.zalando.co.uk/nike-vision"
   }, {
     "key": "N12",
     "name": "Nike Performance",
-    "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
+    "logoUrl" : "https://i1.ztat.net/brand/nike-performance.jpg",
+    "logoLargeUrl" : "https://i1.ztat.net/brandxl/nike-performance.jpg",
     "shopUrl": "https://www.zalando.co.uk/nike-performance",
     "brandFamily": {
       "key": "NIKE",
@@ -85,6 +85,11 @@ GET /brands
 }
 ```
 
+To query multi values in just one request, just add the filter with the new value again. Keep in mind that the default paging is 20. If more brands are requested, the `pageSize` parameter needs to be adjusted.
+
+**Example:** [`https://api.zalando.com/brands?key=NV3&key=N12`](https://api.zalando.com/brands?key=NV3&key=N12)
+
+ 
 ### Get a single brand
 ```
 GET /brands/{key}
@@ -94,15 +99,16 @@ GET /brands/{key}
 **Response**
 ```javascript
 {
-  "key": "N12",
-  "name": "Nike Performance",
-  "logoUrl": "https://static-img.zalando.de/brand/nike-performance.jpg",
-  "shopUrl": "https://www.zalando.co.uk/nike-performance",
-  "brandFamily": {
-    "key": "NIKE",
-    "name": "Nike",
-    "shopUrl": "https://www.zalando.co.uk/nike"
-  }
+  "key" : "N12",
+  "name" : "Nike Performance",
+  "logoUrl" : "https://i1.ztat.net/brand/nike-performance.jpg",
+  "logoLargeUrl" : "https://i1.ztat.net/brandxl/nike-performance.jpg",
+  "brandFamily" : {
+    "key" : "NIKE",
+    "name" : "Nike",
+    "shopUrl" : "https://www.zalando.co.uk/nike"
+  },
+  "shopUrl" : "https://www.zalando.co.uk/nike-performance"
 }
 ```
 <br><br>
