@@ -34,13 +34,17 @@ GET /categories
 
 **Parameters**
 
-|Name|Type| Description|
-|---|---|---|
-|name|string|Filters categories by its name containing the given string (ignoring case)|
-|type|string|Filters categories by its type containing the given string (ignoring case)|
-|outlet|boolean|Filters outlet categories|
-|hidden|boolean|Filters hidden categories|
-|targetGroup|enum|Filters categories matching the given tragetGroup (all, women, men, kids)|
+|Name|Type| Multi Value|Description|
+|---|---|---|---|
+|name|string|Yes|Filters categories by its name containing the given string (ignoring case)|
+|key|string|Yes|Filters categories by its key exact matching the given string (ignore case)|
+|parentKey|string|Yes|Filters categories by its parentKey exact matching the given string (ignore case)|
+|childKey|string|Yes|Filters categories by its childKey containing the given string (ignore case)|
+|type|string|No|Filters categories by its type containing the given string (ignoring case)|
+|outlet|boolean|No|Filters outlet categories|
+|hidden|boolean|No|Filters hidden categories|
+|targetGroup|enum|No|Filters categories matching the given tragetGroup (all, women, men, kids)|
+|suggestedFilter|string|Yes|Filters categories by its suggestedFilter containing the given string (ignoring case)|
 
 **Example:** [`https://api.zalando.com/categories?name=shoes&type=sports&outlet=true&hidden=false&targetGroup=kids&page=1&pageSize=20`](https://api.zalando.com/categories?name=shoes&type=sports&outlet=true&hidden=false&targetGroup=kids&page=1&pageSize=20)
 
