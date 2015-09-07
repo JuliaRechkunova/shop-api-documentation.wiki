@@ -16,14 +16,9 @@ Demo WebApp: [see it in action](http://zalando.github.io/shop-api-demo/)
 
 ### Schema
 
-The API has a machine-readable [JSON schema](http://json-schema.org/) that describes what resources are available via the API and how they are represented.
-You can access the schema using cURL:
+There is a swagger based JSON Schema available at https://api.zalando.com/schema/swagger.json
 
-```javascript
-$ curl 'https://api.zalando.com/schema/api.schema.json'
-```
-
-There is also a browser friendly html page generated from that schema: [API Endpoint Reference](https://api.zalando.com/docs/index.html)
+Additionally a browser friendly html page including interactive API exploration is available on the [Swagger documentation page](https://api.zalando.com/swagger/index.html).
 
 ### Choosing the right shop
 
