@@ -16,4 +16,4 @@
 
 [**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
 
-[**3rd party clients**](https://github.com/zalando/shop-api-documentation/wiki/3rd_party_clients)
+[**3rd party clients**](https://github.com/zalando/shop-api-documentation/wiki/Zalando-Shop-API-3rd-party-clients)
