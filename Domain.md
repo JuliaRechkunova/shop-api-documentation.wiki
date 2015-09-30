@@ -23,7 +23,7 @@ For legal reasons we have not all [article](https://github.com/zalando/shop-api-
 |**nl-BE**|www.zalando.be|EU|EUR|21%|
 |**nl-NL**|www.zalando.nl|EU|EUR|21%|
 |**no-NO**|www.zalando.no|EU|NOK|25%| 
-|**pl-PL**|www.zalando.pl|EU|EUR|23%|
+|**pl-PL**|www.zalando.pl|EU|PLN|23%|
 |**sv-SE**|www.zalando.se|EU|SEK|25%|
 
 
