@@ -78,7 +78,9 @@ GET /categories
   "size": 2
 }
 ```
-Categories are returned as a unordered flat list. It should be easy to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`. In order to get the root category do
+Categories are returned as a unordered flat list. It should be easy to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`. 
+### Get the root category
+In order to get the root category:
 ```
 GET /domains
 ```
