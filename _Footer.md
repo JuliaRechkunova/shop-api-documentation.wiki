@@ -1,0 +1,1 @@
+[This Wiki](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction) | [API Endpoint Reference](https://api.zalando.com/swagger/index.html) | [API Schema](https://api.zalando.com/schema/swagger.json) | [Demo App](https://github.com/zalando/shop-api-demo/)
