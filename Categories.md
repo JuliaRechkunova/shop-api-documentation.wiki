@@ -78,8 +78,23 @@ GET /categories
   "size": 2
 }
 ```
-Categories are returned as a unordered flat list. It should be easy to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`.
+Categories are returned as a unordered flat list. It should be easy to rebuild the tree structure using the `parentKey` and `childKeys`. For each country/language there is only one root category having no `parentKey`. In order to get the root category do
+```
+GET /domains
+```
+**Example:** [`https://api.zalando.com/domains`](https://api.zalando.com/domains)
 
+**Response**
+```javascript
+{
+  "languageCode" : "en",
+  "countryCode" : "GB",
+  "currencyCode" : "GBP",
+  "taxRate" : 0.2,
+  "rootCategoryKey" : "catalog",
+  "shopUrl" : "www.zalando.co.uk"
+}
+```
 ***
 ### Get a single category
 ```
