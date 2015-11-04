@@ -1,6 +1,6 @@
 * [Overview](#overview)
-* [General filter](#general-filters)
-* [Specific filter](#specific-filters)
+* [General filters](#general-filters)
+* [Specific filters](#specific-filters)
 * [API](#api)
  * [Get all filters](#get-all-filters)
  * [Get a single filter](#get-a-single-filter)
