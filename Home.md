@@ -3,6 +3,8 @@
 **Endpoints:**
 
 * [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
+
+* [**Article-reviews**](https://github.com/zalando/shop-api-documentation/wiki/Article-reviews)
   
 * [**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
 
