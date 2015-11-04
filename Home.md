@@ -12,7 +12,7 @@
 
 [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
-[**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Pagination)
+[**Pagination**](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction#pagination)
 
 [**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
 
