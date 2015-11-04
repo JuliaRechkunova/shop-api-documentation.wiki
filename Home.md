@@ -1,17 +1,19 @@
 [**API introduction**](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction)
 
-[**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
+**Endpoints**
+
+* [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
   
-[**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
+* [**Brands**](https://github.com/zalando/shop-api-documentation/wiki/Brands)
 
-[**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
+* [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
-[**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
+* [**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
 
-[**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
+* [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
 
-[**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
+* [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
 
-[**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
+* [**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
 
 [**3rd party clients**](https://github.com/zalando/shop-api-documentation/wiki/Zalando-Shop-API-3rd-party-clients)
