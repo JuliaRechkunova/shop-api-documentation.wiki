@@ -1,6 +1,6 @@
 [**API introduction**](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction)
 
-**Endpoints**
+**Endpoints:**
 
 * [**Articles**](https://github.com/zalando/shop-api-documentation/wiki/Articles)
   
