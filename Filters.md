@@ -1,6 +1,6 @@
 * [Overview](#overview)
-* [General filter](#general-filter)
-* [Specific filter](#specific-filter)
+* [General filter](#general-filters)
+* [Specific filter](#specific-filters)
 * [API](#api)
  * [Get all filters](#get-all-filters)
  * [Get a single filter](#get-a-single-filter)
@@ -29,7 +29,7 @@ We provide a set of different filters, but please note not all filters are usefu
 |**ageGroup**|every article has at least one ageGroup|babies, kids, teen, adult|
 |[**upperMaterial**](#uppermaterial)|most articles have an upper material|canvas, leather, linen, wool, silk, ...|
 
-## Specific filter
+## Specific filters
 These filters are not for all products available (see description). 
 
 |key|description|value|
