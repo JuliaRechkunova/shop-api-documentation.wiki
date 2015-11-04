@@ -10,7 +10,7 @@
 
 * [**Categories**](https://github.com/zalando/shop-api-documentation/wiki/Categories)
 
-* [**Domain**](https://github.com/zalando/shop-api-documentation/wiki/Domain)
+* [**Domains**](https://github.com/zalando/shop-api-documentation/wiki/Domains)
 
 * [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
 
