@@ -9,7 +9,7 @@
  * [sports](#sports)
 
 ## Overview
-We provide a set of different filters, but please note not all filters are useful for all articles or categories, therefore we provide here a list of [general filter](#general-filter)  for all articles and [filter](#specific-filter) which are more for specific article groups.
+We provide a set of different filters, but please note not all filters are useful for all articles or categories, therefore we provide here a list of [general filter](#general-filters)  for all articles and [filter](#specific-filters) which are more for specific article groups.
 
 ## General filters
 |key|description|value|
