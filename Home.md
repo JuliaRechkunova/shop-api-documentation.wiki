@@ -14,7 +14,7 @@
 
 * [**Facets**](https://github.com/zalando/shop-api-documentation/wiki/Facets)
 
-* [**Filter**](https://github.com/zalando/shop-api-documentation/wiki/Filter)
+* [**Filters**](https://github.com/zalando/shop-api-documentation/wiki/Filters)
 
 * [**Recommendations**](https://github.com/zalando/shop-api-documentation/wiki/Recommendations)
 
