@@ -251,4 +251,4 @@ image type
 
 ### color
 * we map the specific article color to one of our 18 color families, which you can filter
-* black, brown, beige, grey, white, blue, petrol, turquoise, green, olive, yellow, orange, red, pink, purple, gold, silver, mulitcolored
+* black, brown, beige, gray, white, blue, petrol, turquoise, green, olive, yellow, orange, red, pink, purple, gold, silver, mulitcolored
