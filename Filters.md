@@ -16,6 +16,7 @@ We provide a set of different filters, but please note not all filters are usefu
 |---|---|---|
 |**articleId**|filter for article by its id||
 |**articleModelId**|filter for articles of the same model||
+|**articleUnitId**|filter for articles by their unit id|see [units](/zalando/shop-api-documentation/wiki/Articles#units)
 |**category**|every article has at least one category|see [categories](https://github.com/zalando/shop-api-documentation/wiki/Categories)|
 |**brand**|every article has one brand|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
 |**brandfamily**|a brand can have a brandFamily|see [brands](https://github.com/zalando/shop-api-documentation/wiki/Brands)|
