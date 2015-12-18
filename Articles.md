@@ -202,7 +202,7 @@ There is no (guaranteed) default sorting. Please always specify the sorting para
 ### Customise Response
 As stated on the [API introduction page](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction#customise-response) its possible to specify the fields that should be returned if not all information are needed. Use the `fields` parameter and send a comma separated list of field names. Use a dot (`.`) to specify fields of sub objects or objects within lists.
 
-**Example get only  article ids:** [`https://api.zalando.com/articles?fields=id`](https://api.zalando.com/articles?fields=id)
+**Example (only  article ids):** [`https://api.zalando.com/articles?fields=id`](https://api.zalando.com/articles?fields=id)
 
 **Response**
 ```javascript
@@ -219,7 +219,7 @@ As stated on the [API introduction page](https://github.com/zalando/shop-api-doc
 }
 ```
 
-**Example get only article and unit ids:** [`https://api.zalando.com/articles?fields=id,units.id`](https://api.zalando.com/articles?fields=id,units.id)
+**Example (only article and unit ids):** [`https://api.zalando.com/articles?fields=id,units.id`](https://api.zalando.com/articles?fields=id,units.id)
 
 **Response**
 ```javascript
