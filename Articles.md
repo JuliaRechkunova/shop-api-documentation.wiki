@@ -5,6 +5,7 @@
  * [Batch query for articles or units](#batch-query-for-articles-or-units)
  * [Fulltext search for articles](#fulltext-search-for-articles)
  * [Sorting articles](#sorting-articles)
+ * [Customise Response](#customise-response)
 * [Additional infos](#additional-infos)
  * [id](#id)
  * [attributes](#attributes)
@@ -200,6 +201,50 @@ There is no (guaranteed) default sorting. Please always specify the sorting para
 
 ### Customise Response
 As stated on the [API introduction page](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction#customise-response) its possible to specify the fields that should be returned if not all information are needed. Use the `fields` parameter and send a comma separated list of field names. Use a dot (`.`) to specify fields of sub objects or objects within lists.
+
+**Example get only  article ids:** [`https://api.zalando.com/articles?fields=id`](https://api.zalando.com/articles?fields=id)
+
+**Response**
+```javascript
+{
+  "content" : [ {
+      "id" : "N1241A0AQ-A11"
+    }, {
+      "id" : "NI242A001-002"
+    }],
+  "totalElements" : 90,
+  "totalPages" : 45,
+  "page" : 1,
+  "size" : 2
+}
+```
+
+**Example get only article and unit ids:** [`https://api.zalando.com/articles?fields=id,units.id`](https://api.zalando.com/articles?fields=id,units.id)
+
+**Response**
+```javascript
+{
+  "content" : [{
+      "id" : "N1241A0AQ-A11",
+      "units" : [{
+          "id" : "N1241A0AQ-A110010000"
+        },{
+          "id" : "N1241A0AQ-A110020000"
+        }]
+    }, {
+      "id" : "NI242A001-002",
+      "units" : [{
+        "id" : "NI242A001-0020010000"
+      },{
+        "id" : "NI242A001-0020020000"
+      }]
+    }],
+  "totalElements" : 90,
+  "totalPages" : 45,
+  "page" : 1,
+  "size" : 2
+}
+```
 
 ## Additional infos
 Some concepts related to articles must be explained in advance:
