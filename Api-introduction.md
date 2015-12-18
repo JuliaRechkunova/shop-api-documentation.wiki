@@ -95,11 +95,46 @@ Requests that return multiple items (except [`Filters`](https://github.com/zalan
 $ curl 'https://api.zalando.com/articles?page=5&pageSize=25'
 
 {
-  "content": [...],          // item objects of the requested resource
+  "content": [...],       // item objects of the requested resource
   "totalElements": 250,   // total number of found items
   "totalPages": 10,       // number of pages for the given pageSize
   "page": 5,              // current page number
   "size": 25              // number of items on the current page
+}
+```
+
+### Customise Response
+
+It's possible to specify which fields should be returned in the response to reduce the amount of data that is send over the network. Just send the `fields` parameter with a comma separated list of field names - this works on all endpoints. It also works for fields of sub objects as well as for objects within lists.
+
+```javascript
+$ curl 'https://api.zalando.com/articles?pageSize=1&fields=id,name,brand.name,units.id,units.size,units.price.value'
+
+{
+  "content": [{
+    "id": "TH341C00E-Q12",
+    "name": "CHILKAT III - Winter boots - phantom grey/paradise pink",
+    "brand" {
+      "name" : "The North Face"
+    },
+    "units" : [ {
+      "id" : "TH341C00E-Q120105000",
+      "size" : "8.5",
+      "price" : {
+        "value" : 75.0
+      }
+    }, {
+      "id" : "TH341C00E-Q120008000",
+      "size" : "6",
+      "price" : {
+        "value" : 75.0
+      }
+    }]
+  }],
+  "totalElements": 200,
+  "totalPages": 200,
+  "page": 1,
+  "size": 1
 }
 ```
 
