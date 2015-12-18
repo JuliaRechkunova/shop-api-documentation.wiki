@@ -2,6 +2,7 @@
 * [API](#api)
  * [Get article information](#get-article-information)
  * [Search articles](#search-articles)
+ * [Batch query for articles or units](#batch-query-for-articles-or-units)
  * [Fulltext search for articles](#fulltext-search-for-articles)
  * [Sorting articles](#sorting-articles)
 * [Additional infos](#additional-infos)
@@ -171,8 +172,10 @@ If no articles are found the response status code is `200 Ok` and the body looks
 }
 ```
 
-To get the data for a list of articleIds do a request similar to this:<br/>
+### Batch query for articles or units
+Use the `articleId` and `articleUnitId` filter for each id as often as needed to get the data for a list of articleIds or articleUnitIds:<br/>
 [`https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11`](https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11)<br/>
+[`https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000`](https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000)<br/>
 Remember that the result is a page with a default size of 20. Use the `pageSize` parameter if more than 20 articles are requested.
 
 ### Fulltext search for articles
