@@ -184,7 +184,6 @@ GET /articles?fullText={search}
 ```
 **Example:** [`https://api.zalando.com/articles/?fullText=blue shoe`](https://api.zalando.com/articles/?fullText=blue%20shoe)
 
-
 ### Sorting articles
 ```
 GET /articles?sort={sorting}
@@ -199,6 +198,9 @@ GET /articles?sort={sorting}
 
 There is no (guaranteed) default sorting. Please always specify the sorting parameter if needed. But keep in mind that sorting will slow down the request, especially when paging through all pages.
 
+### Customise Response
+As stated on the [API introduction page](https://github.com/zalando/shop-api-documentation/wiki/Api-introduction#customise-response) its possible to specify the fields that should be returned if not all information are needed. Use the `fields` parameter and send a comma separated list of field names. Use a dot (`.`) to specify fields of sub objects or objects within lists.
+
 ## Additional infos
 Some concepts related to articles must be explained in advance:
 
@@ -211,9 +213,6 @@ The Attributes describe the article. The Article details operation brings those 
 ### units 
 [https://api.zalando.com/articles/{articleId}/units](https://api.zalando.com/articles/{articleId}/units)  
 [https://api.zalando.com/articles/{articleId}/units/{unitId}](https://api.zalando.com/articles/{articleId}/units/{unitId})  
-
-Batch query for units (returns full article objects):
-[https://api.zalando.com/articles?articleUnitId={unitId1}&articleUnitId={unitId2}](https://api.zalando.com/articles?articleUnitId={unitId1}&articleUnitId={unitId2})
 
 all available sizes of that article with: unit id, [size](#size), price info and availability
 
