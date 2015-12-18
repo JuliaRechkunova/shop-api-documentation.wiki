@@ -177,7 +177,7 @@ If no articles are found the response status code is `200 Ok` and the body looks
 Use the `articleId` and `articleUnitId` filter for each id as often as needed to get the data for a list of article ids:<br/>
 [`https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11`](https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11)<br/><br/>
 or article unit ids:<br/>
-[`https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000`](https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000)<br/><br/>
+[`https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleUnitId=NI242A001-0020150000`](https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleUnitId=NI242A001-0020150000)<br/><br/>
 Remember that the result is a page with a default size of 20. Use the `pageSize` parameter if more than 20 articles are requested.
 
 ### Fulltext search for articles
