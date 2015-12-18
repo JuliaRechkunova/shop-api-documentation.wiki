@@ -209,6 +209,9 @@ The Attributes describe the article. The Article details operation brings those 
 [https://api.zalando.com/articles/{articleId}/units](https://api.zalando.com/articles/{articleId}/units)  
 [https://api.zalando.com/articles/{articleId}/units/{unitId}](https://api.zalando.com/articles/{articleId}/units/{unitId})  
 
+Batch query for units (returns full article objects):
+[https://api.zalando.com/articles?articleUnitId={unitId1}&articleUnitId={unitId2}](https://api.zalando.com/articles?articleUnitId={unitId1}&articleUnitId={unitId2})
+
 all available sizes of that article with: unit id, [size](#size), price info and availability
 
 |key|description|
