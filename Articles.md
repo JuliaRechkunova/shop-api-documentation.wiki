@@ -174,8 +174,9 @@ If no articles are found the response status code is `200 Ok` and the body looks
 ```
 
 ### Batch query for articles or units
-Use the `articleId` and `articleUnitId` filter for each id as often as needed to get the data for a list of articleIds or articleUnitIds:<br/>
-[`https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11`](https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11)<br/>
+Use the `articleId` and `articleUnitId` filter for each id as often as needed to get the data for a list of articleIds:<br/>
+[`https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11`](https://api.zalando.com/articles?articleId=N1241A0AQ-A11&articleId=NI242A001-002&articleId=AN621C0S5-K11)<br/><br/>
+or articleUnitIds:<br/>
 [`https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000`](https://api.zalando.com/articles?articleUnitId=N1241A0AQ-A110008000&articleId=NI242A001-0020150000)<br/>
 Remember that the result is a page with a default size of 20. Use the `pageSize` parameter if more than 20 articles are requested.
 
